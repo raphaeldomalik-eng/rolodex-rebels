@@ -316,13 +316,13 @@ export const commercialServices: Record<string, CommercialServiceData> = {
   },
   artistWebsiteDesign: {
     name: "Artist Website Design",
-    seoTitle: "Artist Website Design | Websites for Musicians | Rolodex Rebels",
-    description: "Artist website design for musicians and bands, built around discovery, releases, live dates, fan relationships and future campaigns.",
+    seoTitle: "Bespoke Artist Website Design | Rolodex Rebels",
+    description: "Custom-built websites for artists and bands, powered by Artist OS. Bring your music, creative identity, audience and career together.",
     path: "/services/artist-website-design",
-    eyebrow: "Digital & Creative / Artist Websites",
-    title: "GIVE THE MUSIC A HOME OF ITS OWN.",
-    intro: "Artist websites built around discovery, releases, live dates, fan relationships and the campaigns that come next.",
-    heroCta: "Build my artist site",
+    eyebrow: "Bespoke artist websites / Powered by Artist OS",
+    title: "YOUR MUSIC. YOUR STORY. YOUR WORLD.",
+    intro: "Your music deserves a digital home as individual as you are. We create bespoke artist websites that bring your creative identity, music, audience and career together.",
+    heroCta: "Let's create your world.",
     breadcrumbs: [...baseBreadcrumbs, { name: "Digital & Creative", path: "/services/digital-creative" }, { name: "Artist Website Design", path: "/services/artist-website-design" }],
     problemEyebrow: "More than a link in bio",
     problemTitle: "BUILD A DIGITAL HOME YOU OWN.",
@@ -356,7 +356,7 @@ export const commercialServices: Record<string, CommercialServiceData> = {
     ],
     assuranceTitle: "AUDIENCE FIRST. BUILD SECOND.",
     assuranceCopy: "The right scope follows the audience need, content, actions and campaign role — not a fixed website template or mandatory retainer.",
-    related: [["Explore Digital & Creative", "/services/digital-creative"], ["Marketing for artists", "/who-we-help/artists"], ["Build your audience", "/services/build-your-audience"]],
+    related: [["Explore Digital & Creative", "/services/digital-creative"], ["Marketing for artists", "/who-we-help/artists"], ["Build your audience", "/services/build-your-audience"], ["Event & Festival Websites", "/services/event-festival-websites"]],
   },
 };
 

@@ -439,3 +439,58 @@
   .event-websites-page .related-links a { min-height: 104px; }
   .event-websites-page .back-link { margin: -28px 0 58px; }
 }
+
+.artist-website-page [id] { scroll-margin-top: 96px; }
+.artist-website-benefits .eyebrow { margin-bottom: 28px; }
+.artist-website-page .inner-cta > p:not(.eyebrow) { max-width: 42ch; margin: 22px auto 0; font-size: 18px; line-height: 1.55; }
+.artist-website-world { position: relative; margin: 8px 0 24px; }
+.artist-website-world-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.artist-website-world-tabs span { position: relative; }
+.artist-website-world-tabs input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.artist-website-world-tabs label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 3px solid var(--ink);
+  font-family: "Bebas", Impact, sans-serif;
+  font-size: 22px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.artist-website-world input:focus-visible + label { outline: 3px solid var(--pink); outline-offset: 3px; }
+.artist-website-world input:checked + label { color: var(--white); background: var(--ink); }
+.artist-website-world-panel { display: none; margin-top: 18px; padding: 22px; border: 3px solid var(--ink); }
+.artist-website-world-panel h3 { margin: 0 0 12px; font-size: 36px; }
+.artist-website-world-panel p { margin: 0 0 10px; font-size: 16px; line-height: 1.55; }
+.artist-website-world:has(#artist-world-music:checked) .panel-artist-world-music,
+.artist-website-world:has(#artist-world-live:checked) .panel-artist-world-live,
+.artist-website-world:has(#artist-world-journey:checked) .panel-artist-world-journey,
+.artist-website-world:has(#artist-world-journal:checked) .panel-artist-world-journal,
+.artist-website-world:has(#artist-world-media:checked) .panel-artist-world-media,
+.artist-website-world:has(#artist-world-press:checked) .panel-artist-world-press,
+.artist-website-world:has(#artist-world-fan-club:checked) .panel-artist-world-fan-club,
+.artist-website-world:has(#artist-world-shop:checked) .panel-artist-world-shop { display: block; }
+.artist-website-steps { margin: 0 0 24px; padding: 0; list-style: none; border-top: 3px solid var(--ink); }
+.artist-website-steps li { padding: 14px 0; border-bottom: 3px solid var(--ink); font-size: 16px; line-height: 1.5; }
+.artist-website-steps span { margin-right: 10px; color: var(--pink); font-family: "Bebas", Impact, sans-serif; font-size: 22px; }
+.artist-website-steps strong { font-family: "Bebas", Impact, sans-serif; font-size: 24px; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; }
+.artist-website-creative-slot {
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+  margin: 0;
+  padding: 24px;
+  border: 3px dashed var(--ink);
+}
+.artist-website-creative-slot figcaption { max-width: 36ch; margin: 0; text-align: center; font-size: 16px; line-height: 1.5; }
