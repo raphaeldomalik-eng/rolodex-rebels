@@ -356,7 +356,7 @@ export const commercialServices: Record<string, CommercialServiceData> = {
     ],
     assuranceTitle: "AUDIENCE FIRST. BUILD SECOND.",
     assuranceCopy: "The right scope follows the audience need, content, actions and campaign role — not a fixed website template or mandatory retainer.",
-    related: [["Explore Digital & Creative", "/services/digital-creative"], ["Marketing for artists", "/who-we-help/artists"], ["Build your audience", "/services/build-your-audience"], ["Event & Festival Websites", "/services/event-festival-websites"]],
+    related: [["Explore Digital & Creative", "/services/digital-creative"], ["Marketing for artists", "/who-we-help/artists"], ["Build your audience", "/services/build-your-audience"], ["Live Show Websites", "/services/live-show-websites"]],
   },
 };
 

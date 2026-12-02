@@ -1,11 +1,15 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import novaValeWebsite from "../../../public/images/showcase/nova-vale-artist-website.webp";
 import { commercialServices } from "../../commercial-service-page";
 import { Arrow, InternalPage } from "../../internal-page";
 import { JsonLd } from "../../json-ld";
 import { pageMetadata, serviceJsonLd } from "../../seo";
 
 const data = commercialServices.artistWebsiteDesign;
+const artistOsHref = "https://artistos.co.uk/";
+const novaValeHref = "https://artistos.co.uk/world/nova-vale";
 
 export const metadata: Metadata = pageMetadata({ title: data.seoTitle, description: data.description, path: data.path });
 
@@ -28,9 +32,9 @@ const directions = [
 const worlds = [
   ["artist-world-music", "Music", "Every release has a story.", "Discover albums, singles, artwork, tracks, credits and the creative world behind the music."],
   ["artist-world-live", "Live", "Experience the music live.", "Explore upcoming performances, tour information and authorised ticketing destinations."],
-  ["artist-world-journey", "Journey", "The story behind the music.", "Explore creative influences, milestones, collaborations and the people who shape the artist's journey. Journey is the enduring biography."],
-  ["artist-world-journal", "Journal", "Stories from the journey.", "Read personal reflections, announcements, news and behind-the-scenes stories. Journal is current editorial."],
-  ["artist-world-media", "Media", "See the music differently.", "Discover approved films, music videos, live performances and photography. No unlicensed media and no autoplay."],
+  ["artist-world-journey", "Journey", "The story behind the music.", "Explore creative influences, milestones, collaborations and the people who shape the artist's journey."],
+  ["artist-world-journal", "Journal", "Stories from the journey.", "Read personal reflections, announcements, news and behind-the-scenes stories."],
+  ["artist-world-media", "Media", "See the music differently.", "Discover approved films, music videos, live performances and photography."],
   ["artist-world-press", "Press", "Discover the artist professionally.", "Explore approved biographies, professional materials and relevant industry enquiries."],
   ["artist-world-fan-club", "Fan Club", "Be part of something more.", "Explore supported fan membership, exclusive content and community experiences."],
   ["artist-world-shop", "Shop", "Take a piece of the music with you.", "Explore eligible merchandise, physical releases, special offers and artist products."],
@@ -109,7 +113,6 @@ export default function ArtistWebsiteDesignPage() {
         <div className="body-copy">
           <p>These are examples of creative possibilities, not templates offered for selection.</p>
           <p>We develop each artist&apos;s website individually, around their own approved identity, artwork, content and ambitions.</p>
-          <p>Illustrative concepts, no invented clients, no template selector or DIY builder.</p>
         </div>
       </section>
       <div className="feature-grid four-up">
@@ -127,7 +130,7 @@ export default function ArtistWebsiteDesignPage() {
           <h2>Build your artist world.</h2>
         </div>
         <div className="body-copy">
-          <p>Illustrative page types with no live actions. This is not a template, and nothing here publishes, plays or changes an artist website.</p>
+          <p>Choose a page to see what it can hold. These are illustrations of what a website can include, not templates.</p>
           <div className="artist-website-world" id="artist-world-selector">
             <div className="artist-website-world-tabs" role="radiogroup" aria-label="Illustrative artist website pages">
               {worlds.map(([id, label], index) => (
@@ -157,6 +160,7 @@ export default function ArtistWebsiteDesignPage() {
         <div className="body-copy">
           <p>Your website is the world your audience sees. Artist OS is the private operating environment that supports the work behind it.</p>
           <p>Capabilities can be selected around each artist&apos;s requirements.</p>
+          <a className="text-link" href={artistOsHref}>Discover Artist OS <Arrow /></a>
         </div>
       </section>
       <div className="feature-grid">
@@ -190,9 +194,15 @@ export default function ArtistWebsiteDesignPage() {
           <h2>Individually designed artist experiences</h2>
         </div>
         <div className="body-copy">
-          <figure className="artist-website-creative-slot">
-            <figcaption>Public artist showcase held until explicit consent and approved assets. No portrait or artist is shown here.</figcaption>
+          <figure className="service-showcase">
+            <a href={novaValeHref} aria-label="Explore the Nova Vale artist website">
+              <Image src={novaValeWebsite} alt="The Nova Vale artist website home page" sizes="(max-width: 980px) 92vw, 52vw" placeholder="blur" />
+            </a>
+            <figcaption>Nova Vale is a fictional demonstration artist. Its website is a working Artist OS website.</figcaption>
           </figure>
+          <h3>Nova Vale</h3>
+          <p>An artist website designed around the music, the creative journey and the individual behind it.</p>
+          <a className="text-link" href={novaValeHref}>Explore the artist experience <Arrow /></a>
         </div>
       </section>
 

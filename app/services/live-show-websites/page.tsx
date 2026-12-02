@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import novaRey from "../../../public/images/showcase/nova-rey-live-show.webp";
 import { Arrow, InternalPage } from "../../internal-page";
 import { JsonLd } from "../../json-ld";
 import { faqJsonLd, pageMetadata, serviceJsonLd } from "../../seo";
@@ -59,6 +61,7 @@ const connected = [
   ["Sell The Show", "Ticket campaigns from announcement to final push.", "/services/sell-the-show"],
   ["Grassroots", "Flyer distribution, posters and local promotion.", "/services/grassroots"],
   ["Digital & Creative", "Show websites, artist websites and creative content.", "/services/digital-creative"],
+  ["Event & Festival Websites", "Ongoing websites for festivals, venues and event series: programme, visitor information and tickets.", "/services/event-festival-websites"],
 ] as const;
 
 const questions = [
@@ -157,7 +160,7 @@ export default function LiveShowWebsitesPage() {
           <a className="text-link" href={novaHref}>Explore the show. <Arrow /></a>
         </article>
       </div>
-      <p className="live-show-note">Both can use same authorised ticket provider. No actual purchase from fictional example, no criticism of ticketing authority, no fabricated real show data.</p>
+      <p className="live-show-note">Both can send fans to the same authorised ticket provider. NOVA REY is a fictional example: no tickets are sold through it.</p>
 
       <section className="inner-split" id="identity">
         <div>
@@ -185,7 +188,7 @@ export default function LiveShowWebsitesPage() {
           <ul className="live-show-routes" id="discovery-routes">
             {discoveryRoutes.map(([name, copy]) => <li key={name}><strong>{name}</strong> — {copy}</li>)}
           </ul>
-          <p>all point to One connected show website. No ranking/traffic guarantees.</p>
+          <p>Every route leads to one connected show website. Search placement and traffic levels cannot be guaranteed.</p>
         </div>
       </section>
 
@@ -229,7 +232,7 @@ export default function LiveShowWebsitesPage() {
               </article>
             ))}
           </div>
-          <p>Illustrative; source tracking only where supported and consented.</p>
+          <p>Illustrative journeys. Campaign sources are measured only where the platform supports it and visitors have consented.</p>
         </div>
       </section>
 
@@ -248,7 +251,7 @@ export default function LiveShowWebsitesPage() {
               <li key={name}><span>{String(index + 1).padStart(2, "0")}</span><strong>{name}</strong> {copy}</li>
             ))}
           </ol>
-          <p>Ticket price, availability and confirmation remain ticketing authority. Fictional demonstration no actual purchase.</p>
+          <p>Ticket price, availability and confirmation always come from the ticketing provider. The NOVA REY example is fictional and offers no real booking.</p>
         </div>
       </section>
 
@@ -270,7 +273,7 @@ export default function LiveShowWebsitesPage() {
             <dl className="live-show-stats source">
               {sourceStats.map(([name, value]) => <div key={name}><dt>{name}</dt><dd>{value}</dd></div>)}
             </dl>
-            <p>Clearly fictional, not real performance; handoff is not sale; matched bookings require supported provider evidence, distinguish unattributed.</p>
+            <p>Fictional figures for illustration, not real campaign results. A ticket handoff is not a sale: bookings are matched only with supported evidence from the ticketing provider, and anything unmatched is reported as unattributed.</p>
           </div>
         </div>
       </section>
@@ -284,8 +287,11 @@ export default function LiveShowWebsitesPage() {
           <h3>NOVA REY</h3>
           <p>The show. The music. The experience.</p>
           <p>Discover how an immersive show website can bring an artist&apos;s identity, line-up, music, venue, promotion and ticketing together.</p>
-          <figure className="live-show-creative-slot">
-            <figcaption>Existing fictional live show demonstration. No real booking is offered.</figcaption>
+          <figure className="service-showcase">
+            <a href={novaHref} aria-label="Experience the NOVA REY show website">
+              <Image src={novaRey} alt="NOVA REY performing on stage, artwork from the NOVA REY show website" sizes="(max-width: 980px) 92vw, 52vw" placeholder="blur" />
+            </a>
+            <figcaption>NOVA REY is a fictional Event Growth Studio artist and show. No real booking is offered.</figcaption>
           </figure>
           <a className="text-link" href={novaHref}>Experience NOVA. <Arrow /></a>
         </div>
