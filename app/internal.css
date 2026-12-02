@@ -439,3 +439,122 @@
   .event-websites-page .related-links a { min-height: 104px; }
   .event-websites-page .back-link { margin: -28px 0 58px; }
 }
+
+.artist-website-page [id] { scroll-margin-top: 96px; }
+.artist-website-benefits .eyebrow { margin-bottom: 28px; }
+.artist-website-page .inner-cta > p:not(.eyebrow) { max-width: 42ch; margin: 22px auto 0; font-size: 18px; line-height: 1.55; }
+.artist-website-world { position: relative; margin: 8px 0 24px; }
+.artist-website-world-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.artist-website-world-tabs span { position: relative; }
+.artist-website-world-tabs input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.artist-website-world-tabs label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 3px solid var(--ink);
+  font-family: "Bebas", Impact, sans-serif;
+  font-size: 22px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.artist-website-world input:focus-visible + label { outline: 3px solid var(--pink); outline-offset: 3px; }
+.artist-website-world input:checked + label { color: var(--white); background: var(--ink); }
+.artist-website-world-panel { display: none; margin-top: 18px; padding: 22px; border: 3px solid var(--ink); }
+.artist-website-world-panel h3 { margin: 0 0 12px; font-size: 36px; }
+.artist-website-world-panel p { margin: 0 0 10px; font-size: 16px; line-height: 1.55; }
+.artist-website-world:has(#artist-world-music:checked) .panel-artist-world-music,
+.artist-website-world:has(#artist-world-live:checked) .panel-artist-world-live,
+.artist-website-world:has(#artist-world-journey:checked) .panel-artist-world-journey,
+.artist-website-world:has(#artist-world-journal:checked) .panel-artist-world-journal,
+.artist-website-world:has(#artist-world-media:checked) .panel-artist-world-media,
+.artist-website-world:has(#artist-world-press:checked) .panel-artist-world-press,
+.artist-website-world:has(#artist-world-fan-club:checked) .panel-artist-world-fan-club,
+.artist-website-world:has(#artist-world-shop:checked) .panel-artist-world-shop { display: block; }
+.artist-website-steps { margin: 0 0 24px; padding: 0; list-style: none; border-top: 3px solid var(--ink); }
+.artist-website-steps li { padding: 14px 0; border-bottom: 3px solid var(--ink); font-size: 16px; line-height: 1.5; }
+.artist-website-steps span { margin-right: 10px; color: var(--pink); font-family: "Bebas", Impact, sans-serif; font-size: 22px; }
+.artist-website-steps strong { font-family: "Bebas", Impact, sans-serif; font-size: 24px; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; }
+/* Showcase: an approved fictional demonstration, framed in the house 3px ink rule with a pink offset */
+.service-showcase { margin: 0 0 26px; }
+.service-showcase a { display: block; border: 3px solid var(--ink); box-shadow: 10px 10px 0 var(--pink); transition: transform .2s ease, box-shadow .2s ease; }
+.service-showcase a:hover { transform: translate(-3px, -3px); box-shadow: 13px 13px 0 var(--pink); }
+.service-showcase a:focus-visible { outline: 3px solid var(--pink); outline-offset: 6px; }
+.service-showcase img { display: block; width: 100%; height: auto; }
+.service-showcase figcaption { margin: 22px 0 0; font-size: 14px; line-height: 1.5; }
+.service-showcase + h3 { margin: 0 0 10px; font-family: "Bebas", Impact, sans-serif; font-size: 40px; font-weight: 400; letter-spacing: .03em; text-transform: uppercase; }
+@media (prefers-reduced-motion: reduce) { .service-showcase a, .service-showcase a:hover { transition: none; transform: none; } }
+
+.live-show-page [id] { scroll-margin-top: 96px; }
+.live-show-page .inner-hero-copy > .text-link { color: var(--white); }
+.live-show-benefits .eyebrow { margin-bottom: 28px; }
+.live-show-page .event-outcomes { margin-top: 0; }
+.live-show-page .event-outcomes h2 { margin-top: 8px; }
+.live-show-page .event-outcomes article > p:last-child { margin-top: 18px; }
+.live-show-routes { margin: 18px 0 24px; padding: 0; list-style: none; }
+.live-show-routes li { padding: 12px 0; border-top: 1px solid var(--ink); font-size: 16px; line-height: 1.5; }
+.live-show-note { max-width: 72ch; margin: -36px 0 clamp(84px, 10vw, 150px); font-size: 16px; line-height: 1.6; }
+.live-show-channels { position: relative; margin: 8px 0 24px; }
+.live-show-channel-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.live-show-channel-tabs span { position: relative; }
+.live-show-channel-tabs input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.live-show-channel-tabs label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 3px solid var(--ink);
+  font-family: "Bebas", Impact, sans-serif;
+  font-size: 22px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.live-show-channels input:focus-visible + label { outline: 3px solid var(--pink); outline-offset: 3px; }
+.live-show-channels input:checked + label { color: var(--white); background: var(--ink); }
+.live-show-channel-panel { display: none; margin-top: 18px; padding: 22px; border: 3px solid var(--ink); }
+.live-show-channel-panel h3 { margin: 0 0 12px; font-size: 36px; }
+.live-show-channel-panel p { margin: 0 0 10px; font-size: 16px; line-height: 1.55; }
+.live-show-channels:has(#channel-artist:checked) .panel-channel-artist,
+.live-show-channels:has(#channel-venue:checked) .panel-channel-venue,
+.live-show-channels:has(#channel-social:checked) .panel-channel-social,
+.live-show-channels:has(#channel-flyers:checked) .panel-channel-flyers { display: block; }
+.live-show-steps { margin: 18px 0 24px; padding: 0; list-style: none; border-top: 3px solid var(--ink); }
+.live-show-steps li { padding: 14px 0; border-bottom: 3px solid var(--ink); font-size: 16px; line-height: 1.5; }
+.live-show-steps span { margin-right: 10px; color: var(--pink); font-family: "Bebas", Impact, sans-serif; font-size: 22px; }
+.live-show-steps strong { font-family: "Bebas", Impact, sans-serif; font-size: 24px; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; }
+.live-show-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 18px 0; border-top: 3px solid var(--ink); border-left: 3px solid var(--ink); }
+.live-show-stats.source { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.live-show-stats div { padding: 16px; border-right: 3px solid var(--ink); border-bottom: 3px solid var(--ink); }
+.live-show-stats dt { font-size: 14px; line-height: 1.4; }
+.live-show-stats dd { margin: 8px 0 0; font-family: "Bebas", Impact, sans-serif; font-size: 42px; line-height: 1; }
+.live-show-page .inner-cta > p:not(.eyebrow) { max-width: 42ch; margin: 22px auto 0; font-size: 18px; line-height: 1.55; }
+@media (max-width: 800px) {
+  .live-show-stats.source { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .live-show-stats, .live-show-stats.source { grid-template-columns: 1fr; }
+  .live-show-note { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.live-show-page) { scroll-behavior: auto; }
+}

@@ -146,7 +146,7 @@ const serviceData = {
       ["Hosting, Maintenance & Support", "Hosting, maintenance and ongoing support can be included where required — as part of the website service, not a separate hosting offer."],
     ],
     offers: "Website Design · Campaign Sites · Search Foundations · Hosting & Support",
-    deeper: [["Explore Artist Website Design", "/services/artist-website-design"], ["Explore Event & Festival Websites", "/services/event-festival-websites"]],
+    deeper: [["Explore Artist Website Design", "/services/artist-website-design"], ["Explore Event & Festival Websites", "/services/event-festival-websites"], ["Explore Live Show Websites", "/services/live-show-websites"]],
     related: [["Music marketing for artists", "/who-we-help/artists"], ["Search and digital visibility", "/services/get-seen"], ["Build a music audience", "/services/build-your-audience"]],
   },
 } as const;
