@@ -82,11 +82,19 @@ export function AnalyticsTracker() {
         recordContactNavigation("email_click");
       } else if (href.startsWith("tel:")) {
         recordContactNavigation("phone_click");
-      } else if (href === "/start-a-project" || href.startsWith("/start-a-project?")) {
+      } else if (href === "/start-a-project" || href.startsWith("/start-a-project?") || href.startsWith("/start-a-project#")) {
         recordEnquiryOrigin(currentPath);
-        trackEvent(currentPath.startsWith("/services/") ? "service_page_enquiry" : "start_project_cta", {
+        const isServiceContext = currentPath.startsWith("/services/") || currentPath.startsWith("/web-development");
+        let serviceInterest = "";
+        try {
+          serviceInterest = new URL(href, window.location.origin).searchParams.get("service") ?? "";
+        } catch {
+          serviceInterest = "";
+        }
+        trackEvent(isServiceContext ? "service_page_enquiry" : "start_project_cta", {
           source_page: currentPath,
           link_text: linkText,
+          ...(serviceInterest ? { service_interest: serviceInterest } : {}),
         });
       } else if (link.dataset.serviceLabel) {
         trackEvent("service_directory_selection", {
