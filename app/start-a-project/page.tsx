@@ -5,14 +5,14 @@ import { pageMetadata } from "../seo";
 import { ProjectBriefForm } from "./project-brief-form";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Start a Music Marketing Project | Rolodex Rebels",
-  description: "Tell Rolodex Rebels what you are promoting, who you want to reach and what you need help with — PR, social media, websites, ticket campaigns or grassroots.",
+  title: "Start a Project | Music & Web Solutions | Rolodex Rebels",
+  description: "Start a music marketing campaign or bespoke website project with Rolodex Rebels — PR, ticket campaigns, flyers, online shops, bookings and business websites.",
   path: "/start-a-project",
 });
 
 export default function StartProject() {
   return (
-    <InternalPage eyebrow="Start a project" title={<>LET&apos;S MAKE<br /><span>SOME NOISE.</span></>} intro="Tell us what you're promoting, who you want to reach and what you need help with." breadcrumbs={[{ name: "Home", path: "/" }, { name: "Start a Project", path: "/start-a-project" }]}>
+    <InternalPage eyebrow="Start a project" title={<>LET&apos;S MAKE<br /><span>SOME NOISE.</span></>} intro="Tell us what you're promoting or building, who you want to reach and what you need help with." breadcrumbs={[{ name: "Home", path: "/" }, { name: "Start a Project", path: "/start-a-project" }]}>
       <section className="contact-grid">
         <div className="contact-card">
           <p className="eyebrow pink">Email us</p>
