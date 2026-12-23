@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { InternalPage, Arrow } from "../internal-page";
 import { pageMetadata } from "../seo";
@@ -34,7 +35,9 @@ export default function StartProject() {
           <a className="text-link" href="tel:+447934419997">Call now <Arrow /></a>
         </div>
       </section>
-      <ProjectBriefForm />
+      <Suspense fallback={null}>
+        <ProjectBriefForm />
+      </Suspense>
     </InternalPage>
   );
 }

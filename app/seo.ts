@@ -136,11 +136,13 @@ export function serviceJsonLd({
   description,
   path,
   areaServed,
+  audienceType = "Music industry",
 }: {
   name: string;
   description: string;
   path: string;
   areaServed?: string | false;
+  audienceType?: string;
 }) {
   return {
     "@context": "https://schema.org",
@@ -155,7 +157,7 @@ export function serviceJsonLd({
       : { areaServed: areaServed
         ? { "@type": "Place", name: areaServed }
         : { "@type": "Country", name: "United Kingdom" } }),
-    audience: { "@type": "Audience", audienceType: "Music industry" },
+    audience: { "@type": "Audience", audienceType },
   };
 }
 

@@ -48,7 +48,7 @@ function initialAttribution(): MarketingAttribution {
   return {
     landingPage: path,
     originatingPage: path,
-    servicePage: path.startsWith("/services/") ? path : "",
+    servicePage: path.startsWith("/services/") || path.startsWith("/web-development") ? path : "",
     audienceRoute: path.startsWith("/who-we-help/") ? path : "",
     referrer: externalReferrer(),
     utmSource: campaign.source,
@@ -87,7 +87,7 @@ export function initialiseMarketingAttribution() {
 
 export function recordMarketingPageContext(path = window.location.pathname) {
   const attribution = initialiseMarketingAttribution();
-  if (path.startsWith("/services/")) attribution.servicePage = path;
+  if (path.startsWith("/services/") || path.startsWith("/web-development")) attribution.servicePage = path;
   if (path.startsWith("/who-we-help/")) attribution.audienceRoute = path;
   saveAttribution(attribution);
 }
@@ -121,11 +121,14 @@ export function getMarketingAttribution() {
 }
 
 export function marketingAttributionParameters() {
+  const path = window.location.pathname;
+  const serviceArea = path.startsWith("/web-development") ? "web_digital_solutions" : "music_marketing";
   const attribution = getMarketingAttribution();
-  if (!attribution) return { page_path: window.location.pathname };
+  if (!attribution) return { page_path: path, service_area: serviceArea };
 
   return {
-    page_path: window.location.pathname,
+    page_path: path,
+    service_area: serviceArea,
     landing_page: attribution.landingPage,
     originating_page: attribution.originatingPage,
     service_page: attribution.servicePage,
