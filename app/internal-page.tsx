@@ -44,6 +44,25 @@ export function InternalPage({
       <SiteHeader />
       <section className={editorial ? "inner-hero editorial-hero" : "inner-hero"}>
         <div className="inner-hero-copy">
+          {breadcrumbs.length > 1 && (
+            <nav aria-label="Breadcrumb">
+              <ol className="webdev-breadcrumbs">
+                {breadcrumbs.map((crumb, index) => {
+                  const isLast = index === breadcrumbs.length - 1;
+                  return (
+                    <li key={crumb.path}>
+                      {index > 0 && <span aria-hidden="true">/</span>}
+                      {isLast ? (
+                        <span aria-current="page">{crumb.name}</span>
+                      ) : (
+                        <Link href={crumb.path}>{crumb.name}</Link>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </nav>
+          )}
           <p className="eyebrow light">{eyebrow}</p>
           <h1>{title}</h1>
           <p>{intro}</p>

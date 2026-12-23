@@ -38,6 +38,7 @@ export function SiteHeader() {
         <summary>Menu</summary>
         <nav aria-label="Mobile navigation">
           {navItems.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
+          <Link href="/guides">Guides</Link>
           <span className="mobile-nav-group-label">Web &amp; Digital Solutions</span>
           <Link href="/web-development">Web &amp; Digital Solutions</Link>
           <Link href="/web-development/ecommerce">E-commerce &amp; Retail</Link>
@@ -63,6 +64,7 @@ export function SiteFooter() {
       <p>Full-service music marketing and bespoke web &amp; digital solutions.<br />From the streets to the screens.</p>
       <div className="footer-links">
         {navItems.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
+        <Link href="/guides">Guides</Link>
         <Link href="/web-development">Web &amp; Digital Solutions</Link>
         <Link href="/start-a-project">Start a Project</Link>
       </div>
