@@ -271,7 +271,7 @@ export const commercialServices: Record<string, CommercialServiceData> = {
   },
   festivalMarketing: {
     name: "Festival Marketing",
-    seoTitle: "Festival Marketing Agency | Ticket & Audience Growth | Rolodex Rebels",
+    seoTitle: "Festival Marketing Agency | Ticket Growth | Rolodex Rebels",
     description: "Festival marketing that connects positioning, PR, digital discovery, grassroots activity, ticket sales and long-term audience growth.",
     path: "/services/festival-marketing",
     eyebrow: "Sell The Show / Festival Marketing",

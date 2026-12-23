@@ -120,15 +120,28 @@ export function getMarketingAttribution() {
   return initialiseMarketingAttribution();
 }
 
+function classifyPageGroup(path: string) {
+  if (path === "/") return "home";
+  if (path.startsWith("/web-development")) return "web_digital_solutions";
+  if (path.startsWith("/services")) return "music_service";
+  if (path.startsWith("/guides")) return "guide";
+  if (path.startsWith("/who-we-help")) return "audience";
+  if (path.startsWith("/start-a-project")) return "enquiry";
+  if (path === "/privacy" || path === "/cookies") return "legal";
+  return "brand";
+}
+
 export function marketingAttributionParameters() {
   const path = window.location.pathname;
   const serviceArea = path.startsWith("/web-development") ? "web_digital_solutions" : "music_marketing";
+  const pageGroup = classifyPageGroup(path);
   const attribution = getMarketingAttribution();
-  if (!attribution) return { page_path: path, service_area: serviceArea };
+  if (!attribution) return { page_path: path, service_area: serviceArea, page_group: pageGroup };
 
   return {
     page_path: path,
     service_area: serviceArea,
+    page_group: pageGroup,
     landing_page: attribution.landingPage,
     originating_page: attribution.originatingPage,
     service_page: attribution.servicePage,
