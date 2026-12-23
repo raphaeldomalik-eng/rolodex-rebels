@@ -61,12 +61,9 @@ export default function DigitalGrowthPage() {
         className="webdev-band webdev-band-bordered"
         aria-labelledby="rwd07-campaigns"
       >
-        <div className="webdev-section-head">
-          <div>
-            <p className="eyebrow pink">Campaigns &amp; engagement</p>
-            <h2 id="rwd07-campaigns">{rwd07.campaigns.heading}</h2>
-          </div>
-          <p className="webdev-lead-copy">{rwd07.campaigns.intro}</p>
+        <div className="webdev-section-head single">
+          <p className="eyebrow pink">Campaigns &amp; engagement</p>
+          <h2 id="rwd07-campaigns">{rwd07.campaigns.heading}</h2>
         </div>
 
         <div className="webdev-cap-grid">
@@ -96,8 +93,8 @@ export default function DigitalGrowthPage() {
           <table className="webdev-table">
             <thead>
               <tr>
-                <th scope="col">What we want to understand</th>
-                <th scope="col">Useful evidence</th>
+                <th scope="col">What you want to know</th>
+                <th scope="col">What we can look at</th>
               </tr>
             </thead>
             <tbody>
@@ -129,7 +126,7 @@ export default function DigitalGrowthPage() {
         aria-labelledby="rwd07-cycle"
       >
         <div className="webdev-section-head single">
-          <p className="eyebrow light">Measure — Understand — Act — Review</p>
+          <p className="eyebrow light">Measure — Understand — Improve — Review</p>
           <h2 id="rwd07-cycle">{rwd07.cycle.heading}</h2>
         </div>
 

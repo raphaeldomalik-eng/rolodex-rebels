@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "../../seo";
 import {
   WebDevFaqSection,
@@ -94,12 +95,9 @@ export default function EcommercePage() {
       </section>
 
       <section className="webdev-band" aria-labelledby="rwd03-more">
-        <div className="webdev-section-head">
-          <div>
-            <p className="eyebrow pink">Industry applications</p>
-            <h2 id="rwd03-more">{rwd03.moreThanPhysical.heading}</h2>
-          </div>
-          <p className="webdev-lead-copy">{rwd03.moreThanPhysical.intro}</p>
+        <div className="webdev-section-head single">
+          <p className="eyebrow pink">Industry applications</p>
+          <h2 id="rwd03-more">{rwd03.moreThanPhysical.heading}</h2>
         </div>
 
         <div className="webdev-cap-grid three-col">
@@ -149,9 +147,14 @@ export default function EcommercePage() {
             <h2 id="rwd03-performance">{rwd03.performance.heading}</h2>
           </div>
           <div className="webdev-prose">
-            {rwd03.performance.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
+            <p>{rwd03.performance.firstParagraph}</p>
+            <p>
+              For the online stores we build, our optional{" "}
+              <Link href="/web-development/digital-growth" style={{ color: "var(--pink-text)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 700 }}>
+                Digital Marketing &amp; Growth
+              </Link>{" "}
+              support can help customers find your products and help you improve the shopping experience. We count completed sales separately from visits and checkout attempts.
+            </p>
           </div>
         </div>
       </section>

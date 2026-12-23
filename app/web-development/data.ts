@@ -93,14 +93,13 @@ export const rwd01 = {
   serviceParam: "not-sure-yet",
   seoTitle: "Bespoke Web Development & Digital Solutions | Rolodex Rebels",
   metaDescription:
-    "Bespoke business websites, e-commerce, booking systems, customer portals and digital integrations designed around the way your business works.",
+    "Bespoke business websites, online shops, bookings and customer accounts. Build a website that works the way your business works.",
   eyebrow: "Web & Digital Solutions",
   h1: "Bespoke Web Development & Digital Solutions",
   supportingHeadline: "Websites that do more than look good.",
   intro: [
-    "Looking for a web development partner who can do more than design a website? Rolodex Rebels develops bespoke websites and connected digital solutions for businesses that need to attract customers, sell online, manage bookings or improve the way their digital services work.",
-    "Your website should be one of the most useful parts of your business. It should make it easy for people to discover what you do, buy what you sell, book your services and get in touch. Behind the scenes, it should give your team the tools and information they need to manage that activity.",
-    "We bring creative design, web development and digital marketing together so the public website and the processes behind it serve the same business objectives.",
+    "We build websites for businesses that want to attract more customers, sell online, take bookings and make everyday work easier. Every website is designed around your brand and what you need it to do.",
+    "Whether you're opening your first online shop, launching a new business or replacing a website you've outgrown, we can help you find the right solution. We also offer optional hosting, ongoing website care and digital marketing support for the websites we build.",
   ],
   heroImage: "/web-dev/hub-hero.jpg",
   heroImageAlt:
@@ -109,8 +108,9 @@ export const rwd01 = {
   workingTogether: {
     heading: "Your website. Your business. Working together.",
     paragraphs: [
-      "A great website is not just about what visitors see. It is about what happens next. Does an enquiry reach the right person? Can a customer find the product they want? Can someone check availability before contacting you? Can your team keep the site up to date without requesting every small change?",
-      "We look at the complete customer journey, not just the individual pages. That means understanding what you sell, how your team operates, where customer requests go, which systems you already use and what information helps you make better decisions.",
+      "A great website should do more than tell people what you offer. It should help them find what they need and take the next step, whether that's buying a product, making a booking or getting in touch.",
+      "It should work just as well for your team. Enquiries should reach the right people. You should be able to keep agreed content up to date, and where your website connects to other business tools, you should spend less time entering the same information in different places.",
+      "We start by understanding how your business works and what you want to improve.",
     ],
   },
   servicesHeading: "What we can build for your business",
@@ -119,19 +119,19 @@ export const rwd01 = {
       number: "01",
       title: "E-commerce & Retail",
       tagline: "Sell online with confidence.",
-      copy: "Branded storefronts, product catalogues, shopping experiences, checkout, order management and appropriate stock, payment and retail integrations.",
+      copy: "Online shops with product ranges, shopping baskets, checkout, orders and delivery or collection options. Where possible, connect your shop to your stock and till systems.",
       ctaLabel: "Explore E-commerce",
       href: "/web-development/ecommerce",
-      highlights: ["Branded storefronts", "Catalogue & variants", "Checkout & fulfilment", "Stock & POS options"],
+      highlights: ["Online shops", "Product ranges", "Checkout & orders", "Stock & till options"],
     },
     {
       number: "02",
       title: "Bookings & Reservations",
       tagline: "Make it easier to book.",
-      copy: "Customer enquiries, availability calendars, appointments, reservations, quotations and operational scheduling designed for the services or resources you manage.",
+      copy: "Let customers check availability, request appointments, ask for a quote or make a booking. Help your team manage the requests and the people, spaces or equipment they need.",
       ctaLabel: "Explore Bookings",
       href: "/web-development/bookings",
-      highlights: ["Availability calendars", "Structured enquiries", "Quotations & holds", "Staff scheduling"],
+      highlights: ["Availability calendars", "Booking enquiries", "Quotes & holds", "Team scheduling"],
     },
   ],
   otherServices: [
@@ -139,39 +139,39 @@ export const rwd01 = {
       number: "03",
       title: "Business Websites",
       tagline: "Make the right first impression.",
-      copy: "Individually designed, responsive websites with clear service information, content management, media, portfolios, search-ready pages and purposeful enquiry journeys.",
+      copy: "A website designed around your brand, with useful service pages, examples of your work, content you can update and easy ways for customers to contact you.",
       ctaLabel: "Explore Business Websites",
       href: "/web-development/business-websites",
     },
     {
       number: "04",
       title: "Customer Management & Portals",
-      tagline: "Build stronger customer relationships.",
-      copy: "Secure accounts, customer records, requests, memberships, communication tools and personalised access to the information customers need.",
+      tagline: "Build better customer relationships.",
+      copy: "Give customers their own secure accounts, access to their information, bookings, documents or membership benefits. Make it easier for staff to manage customer requests and follow up.",
       ctaLabel: "Explore Customer Portals",
       href: "/web-development/customer-portals",
     },
     {
       number: "05",
       title: "Custom Business Solutions",
-      tagline: "Connect the way you work.",
-      copy: "Tailored website functionality, integrations and workflows that can connect bookings, sales, customer information, inventory and existing business systems.",
+      tagline: "Make your website work with your business.",
+      copy: "Connect enquiries, sales, bookings and customer accounts to suitable business tools, or build features specific to the website you need.",
       ctaLabel: "Explore Custom Business Solutions",
       href: "/web-development/business-solutions",
     },
     {
       number: "06",
       title: "Digital Marketing & Growth",
-      tagline: "Understand what works.",
-      copy: "Campaign pages, search visibility, audience engagement, website analytics and practical recommendations for improving your digital performance.",
+      tagline: "Help your new website get noticed.",
+      copy: "We can help people discover the website we build for you, plan campaigns, measure visits and enquiries, and find ways to improve results.",
       ctaLabel: "Explore Digital Growth",
       href: "/web-development/digital-growth",
     },
     {
       number: "07",
       title: "Website Management & Support",
-      tagline: "Keep moving after launch.",
-      copy: "Optional hosting, updates, ongoing maintenance, content support, monitoring and performance reviews.",
+      tagline: "We're here after launch.",
+      copy: "Optional hosting, updates, content help, maintenance and performance checks for websites built by Rolodex.",
       ctaLabel: "Explore Website Support",
       href: "/web-development/website-management",
     },
@@ -180,43 +180,43 @@ export const rwd01 = {
   businessTypes: [
     {
       title: "Service businesses",
-      copy: "Present your services, qualify enquiries and make it easier for new customers to arrange a consultation or appointment.",
+      copy: "Show what you do, explain your expertise and make it easy for people to ask for a quote or arrange a consultation.",
     },
     {
       title: "Retailers and brands",
-      copy: "Showcase products, let customers shop online and connect the storefront to the systems that help you manage orders and stock.",
+      copy: "Showcase and sell products online. Connect your shop to the tools you use to manage stock and orders where possible.",
     },
     {
       title: "Studios, spaces and equipment hire",
-      copy: "Make availability, pricing requests and bookings easier to manage, while keeping customers informed.",
+      copy: "Show what's available, receive rental enquiries, prepare quotes and keep track of bookings.",
     },
     {
       title: "Hospitality, training and experiences",
-      copy: "Give customers a clear way to discover what's available, register, reserve or book an experience, with the appropriate operational tools behind it.",
+      copy: "Help people explore what's on offer, register for a course, reserve a space or book an experience.",
     },
     {
       title: "Businesses with more complex requirements",
-      copy: "Create a secure portal or integrate existing software around a specific customer or staff workflow rather than buying a one-size-fits-all solution.",
+      copy: "Give customers a secure place to manage their requests, or connect your new website to systems your staff already use.",
     },
   ] satisfies TitledCopy[],
   illustrativeJourney: {
     heading: "See what a connected website can do",
-    label: "Illustrative journey: a studio hire business",
+    label: "Illustrative example: a studio hire business",
     steps: [
-      "A potential customer discovers the studio through search or a campaign.",
-      "They explore the facilities, view available time slots and submit their requirements.",
-      "The team receives a structured enquiry, checks availability and prepares a quotation.",
-      "Once the agreed terms are accepted, the reservation can be recorded in the operational schedule.",
-      "With the appropriate analytics connected, the business can understand which sources and pages generate valuable enquiries.",
+      "A customer finds the studio online and looks at the facilities.",
+      "They check available times and send the details of their project.",
+      "The studio team receives the enquiry, checks availability and prepares a quote.",
+      "Once everything is agreed, the team confirms the booking and updates its schedule.",
+      "With suitable reporting in place, the business can see which pages and promotions are bringing in enquiries.",
     ],
     closing:
-      "The website becomes part of the way the business attracts customers and manages work. The exact booking, confirmation and payment steps are designed for the individual business.",
+      "We choose the features and booking process that suit your business. You don't need every feature at once.",
   },
   uniqueDesign: {
     heading: "Unique design. Practical functionality.",
     paragraphs: [
-      "No two businesses are the same. Your website should reflect your identity, your audience and your priorities. Behind that design, we select the content, commerce, booking, communication and reporting capabilities that fit your requirements. We can work with suitable existing systems rather than replacing them unnecessarily.",
-      "Start with the functionality you need now and plan for what may be useful later. You do not need to commission every feature at once.",
+      "No two businesses are the same. We design your website to reflect your brand and give customers the features they actually need.",
+      "Start with a simple website if that's enough for now. We can plan for a shop, bookings, customer accounts or other features as your business grows. If business tools you already use can work with your new site, we'll explore how to connect them.",
     ],
   },
   howWeWork: {
@@ -224,23 +224,23 @@ export const rwd01 = {
     steps: [
       {
         title: "Understand",
-        copy: "Tell us what your business does, who you want to reach and what you want visitors to be able to do.",
+        copy: "Tell us what you do, who you want to reach and what you want people to be able to do.",
       },
       {
         title: "Design",
-        copy: "We establish the customer journey, visual direction, content structure and required functionality.",
+        copy: "We agree how your website will look, what pages it needs and how customers will use it.",
       },
       {
         title: "Build and connect",
-        copy: "We develop the website and agree suitable integrations, content management and enquiry or transaction workflows.",
+        copy: "We develop the website and check which features and business connections will work for your project.",
       },
       {
         title: "Launch",
-        copy: "We test the agreed journeys, prepare your content and plan the launch around your business.",
+        copy: "We test the agreed features and prepare your website for its launch.",
       },
       {
         title: "Support and grow",
-        copy: "If you need ongoing support, we can agree a separate website management or digital growth service.",
+        copy: "Choose optional hosting, website care or marketing support for the website we've built for you.",
       },
     ] satisfies TitledCopy[],
   },
@@ -249,32 +249,32 @@ export const rwd01 = {
     {
       question: "What is bespoke web development?",
       answer:
-        "It means designing and developing a website around your brand, customers and business requirements. It can include a straightforward company website or more specialised features, such as a store, booking experience, customer portal or integration with existing systems.",
+        "It's a website designed and built around your business, rather than simply choosing an off-the-shelf design. It could be a company website, an online shop or a site with more specialised features such as bookings or customer accounts.",
     },
     {
       question: "Do you work with businesses outside music?",
       answer:
-        "Yes. Our Web & Digital Solutions service is for businesses that need a useful digital presence, from professional services and independent retailers to hire, training and hospitality businesses. We establish the requirements for each project rather than assuming a single industry workflow.",
+        "Yes. We help businesses in different industries, including independent retailers, professional services, hire businesses, training providers and hospitality. We work out what each business needs.",
     },
     {
       question: "Can I start with a simple website and add features later?",
       answer:
-        "Yes. We can plan a first release around the pages and functionality you need now, with a design and architecture that considers agreed future requirements. More specialised features and integrations can be scoped separately.",
+        "Yes. We can plan a website that covers what you need now and leaves room for new features later.",
     },
     {
       question: "How much does a bespoke website cost?",
       answer:
-        "The cost depends on the design, number and type of pages, content, functionality, integrations and ongoing support you need. We establish the scope before agreeing an estimate, so you know what you are commissioning.",
+        "It depends on the design, pages, features and ongoing help you need. We'll discuss your requirements and agree what's included before preparing a quote.",
     },
     {
-      question: "Can you work with our existing website and software?",
+      question: "Can you replace my existing website?",
       answer:
-        "We can assess your current setup and recommend what to retain, improve, connect or replace. The feasibility of integrations depends on the available interfaces, permissions and technical condition of the systems.",
+        "Yes. If you're ready for a new website, we can review what you have and agree what to keep, improve or replace. We can also check whether your existing business software can connect to the new website.",
     },
   ] satisfies FaqItem[],
   closing: {
     heading: "Ready to build something that works for your business?",
-    copy: "You don't need to have a complete technical specification. Tell us what you are trying to achieve, what you have today and what is not working as well as you would like. We'll use that conversation to establish the right scope for your project.",
+    copy: "Tell us what you want to achieve. You don't need to know how to build a website or have every detail worked out before getting in touch.",
   },
 };
 
@@ -284,125 +284,122 @@ export const rwd02 = {
   serviceParam: "business-websites",
   seoTitle: "Custom Business Website Design & Development | Rolodex Rebels",
   metaDescription:
-    "Business website design and development with editable CMS content, responsive layouts, portfolios, enquiry forms and search-ready service pages.",
+    "Custom business website design, pages you can update, portfolios, contact forms and search-friendly websites. New websites and replacement builds.",
   eyebrow: "Web & Digital Solutions / Business Websites",
   h1: "Custom Business Website Design & Development",
   supportingHeadline: "A website as individual as your business.",
   intro: [
-    "We design and develop custom business websites for independent businesses, professional service firms and established companies that need a distinctive, easy-to-use online presence. If you need a new website, a redesign or an editable content management system (CMS), we plan the site around the way your customers discover and contact you.",
-    "Your website is often the first place a potential customer gets to know you. It should tell your story clearly, establish confidence in what you do and make the next step effortless.",
+    "Your website is often the first place a potential customer gets to know you. We design and build business websites that show who you are, explain what you offer and make it easy for people to get in touch.",
+    "Whether you need your first website or want to replace an existing one, we'll help you create a site your customers enjoy using and your team can look after.",
   ],
   heroImage: "/web-dev/business-websites.jpg",
   heroImageAlt:
     "Design and architecture studio colleagues reviewing printed brand layouts and material swatches on a timber worktable",
-  heroCaption: "Bespoke design, editable CMS & search-ready pages",
+  heroCaption: "Bespoke design, editable pages & search-friendly structure",
   chooseYou: {
     heading: "Give people a reason to choose you",
     paragraphs: [
-      "Customers want to understand what makes your business different, see the quality of your work and know how to take the next step. An outdated site, unclear service information or a difficult mobile experience can get in the way of all three.",
-      "We organise your website around the questions customers actually ask. What do you offer? Who do you help? What does your work look like? How can they buy, book or get in touch? Your design, content and calls to action should lead naturally from one question to the next.",
+      "Good design builds confidence. Clear information helps customers decide. A simple enquiry process makes it easier for them to take the next step.",
+      "We'll plan useful pages around the questions your customers ask: what do you offer, who do you help, what does your work look like and how can they contact you?",
     ],
   },
-  capabilitiesHeading: "Design and functionality that work together",
+  capabilitiesHeading: "What we can build into your website",
   capabilities: [
     {
-      title: "Bespoke brand and responsive design",
-      copy: "An original website designed around your business identity, with layouts that work across phones, tablets and desktops. Thoughtful navigation, readable content, accessible controls and clear ways to take action.",
+      title: "A design that's yours",
+      copy: "Create a distinctive look that reflects your brand, with layouts that work on phones, tablets and computers.",
     },
     {
       title: "Company and service pages",
-      copy: "Tell your story, introduce your team, explain services and packages, and guide visitors towards the right contact or enquiry. Build distinct, useful pages rather than forcing everything into a single homepage.",
+      copy: "Introduce your team, explain your services and packages, show why customers should choose you and guide them towards an enquiry.",
     },
     {
-      title: "Portfolios, projects and case studies",
-      copy: "Showcase approved images, completed work, examples and the details that help people understand your expertise. Create structured project collections where the business needs to publish work regularly, and make customer-facing galleries and downloads easy to find.",
+      title: "Portfolios, projects and galleries",
+      copy: "Showcase your completed work and approved photographs. Make it easy to add new projects, case studies and examples over time.",
     },
     {
-      title: "Editable content",
-      copy: "We can provide an appropriate visual content management experience for agreed areas of the site, such as headlines, descriptions, service information, images, news and featured content. Preview and approve updates before publishing where the project includes that workflow, with version history and recovery options where supported. Your team can manage designated content without having to edit website code or dismantle the design.",
+      title: "Content you can update",
+      copy: "If you want to look after your website yourself, we can include a content management system (CMS). This lets you change agreed text, images and news without needing to write code. Depending on your project, you can preview changes before making them live and recover earlier versions.",
     },
     {
-      title: "Media and digital assets",
-      copy: "Organise your approved photography, graphics, videos and downloadable materials in a managed media workflow. Use relevant, optimised assets, with useful descriptions and accessible image text, rather than relying on uncontrolled links to third-party websites.",
+      title: "Images, video and downloads",
+      copy: "Bring your approved photographs, graphics, videos and brochures together. Make sure they look good, load well and are easy for visitors to use.",
     },
     {
-      title: "News, blogs and resources",
-      copy: "Publish updates, guides and articles that give customers a reason to return and help search engines understand your expertise. We can design category views, searchable content or resource directories where these are useful to your audience.",
+      title: "News, blogs and useful resources",
+      copy: "Share stories, advice and updates. Organise articles or guides so customers can find the information they want.",
     },
     {
-      title: "Enquiries and lead capture",
-      copy: "Create clear contact forms, service-specific questions, calls to action and appropriate confirmation messages. Where required, connect submissions to a structured customer inbox or your existing customer management system, instead of relying solely on a general mailbox.",
+      title: "Contact forms and enquiries",
+      copy: "Ask the right questions when someone gets in touch. If needed, connect the forms to an appropriate customer inbox or the system your team uses to follow up.",
     },
     {
-      title: "Search and performance foundations",
-      copy: "Descriptive page titles, relevant content, sensible URL structure, navigation, mobile usability, optimised media and technical search setup. Agree how to measure important actions such as enquiries, calls, bookings or product interest when suitable analytics and consent mechanisms are in place.",
+      title: "Built to be found",
+      copy: "We'll plan clear page names, useful content and links that help people and search engines find your services. We'll consider how quickly the website loads and how easy it is to use on a phone.",
     },
   ] satisfies TitledCopy[],
   newOrBetter: {
-    heading: "A new website or a better version of the one you have",
+    heading: "A new website or a fresh start",
     options: [
       {
         title: "Starting from scratch?",
-        copy: "We can help establish the website structure, design and essential content, even if you are still deciding what functionality you need.",
+        copy: "We'll help you decide which pages, content and features you need to get your business online.",
       },
       {
         title: "Replacing an existing website?",
-        copy: "We review its useful content, existing pages, search visibility, customer journeys and technical dependencies. We agree which pages and assets should be retained, rewritten, moved or redirected, and plan the transition to avoid unnecessary disruption. Migration of domains, content or third-party systems is scoped before launch.",
+        copy: "We'll look at the useful pages, photographs, links and search performance of your current site as part of planning the new website. We'll agree how to move content and manage address changes, so customers can still find you.",
       },
     ] satisfies TitledCopy[],
   },
   growWithYou: {
     heading: "A website that can grow with you",
     intro:
-      "Start with a clear online presence. Add a store, booking forms, a client portal, campaign pages or integrated business features as demand grows, where they fit the agreed architecture.",
-    journeyLabel: "Illustrative journey: a professional services firm",
+      "Start with a strong online presence. If you need them later, we can discuss adding an online shop, bookings, client accounts or new campaign pages to the website we built.",
+    journeyLabel: "Illustrative example: a professional services firm",
     journeyCopy:
-      "A visitor searches for a service, arrives on a focused service page, reviews a representative project and submits a consultation enquiry. The firm's team receives the relevant details, follows up and can assess which pages and marketing sources are generating interest when measurement is available. The team can keep agreed service descriptions and project content current without redesigning the website every time.",
+      "Someone searches for advice, finds the firm's service page, looks at examples of its work and requests a consultation. The team receives the enquiry and follows up. They can update their service information and add new projects without needing a new website every time.",
   },
   approach: {
-    heading: "A practical approach to your project",
-    paragraphs: [
-      "We begin with your brand, audience, current website and objectives. Together we agree the page structure, content responsibilities, editing and enquiry needs, integrations and launch requirements. We then design, develop and test the customer journeys that matter to your business.",
-      "Once your website is ready, ongoing updates, monitoring and growth services can be agreed separately. The website should meet your needs today without committing you to functionality you do not need.",
-    ],
+    heading: "How we look after your project",
+    firstParagraph:
+      "We agree your design, pages, content, features and launch requirements with you. Then we build and test the website around what customers and staff need to do.",
   },
   related: [
+    { label: "E-commerce & Retail", href: "/web-development/ecommerce" },
     { label: "Bookings & Reservations", href: "/web-development/bookings" },
     { label: "Customer Management & Portals", href: "/web-development/customer-portals" },
-    { label: "Digital Marketing & Growth", href: "/web-development/digital-growth" },
-    { label: "Website Management & Support", href: "/web-development/website-management" },
   ] satisfies RelatedLink[],
   faqsHeading: "Frequently asked questions about business website design",
   faqs: [
     {
       question: "Can you design a website for a small business?",
       answer:
-        "Yes. We can focus on the essential pages, content, mobile experience and enquiries your business needs to begin with. More complex features can be added when they have a clear purpose.",
+        "Yes. We'll focus on the pages and features you need and avoid asking you to pay for things you don't need.",
     },
     {
       question: "Will I be able to edit my own website?",
       answer:
-        "We can include a CMS for agreed areas such as service text, project images, news and featured content. We define which content your team can edit, who can publish it and what changes require development support.",
+        "We can include tools for your team to update agreed text, pictures, news and projects. We'll explain what you can change yourself and which changes need our help.",
     },
     {
       question: "Can you redesign my existing company website?",
       answer:
-        "Yes. We can review the current content, design, navigation, functionality and search visibility. We plan how useful pages, domains, links and content will be retained or migrated before launch.",
+        "Yes. We can build a replacement website, using the useful parts of your current site and planning how to move your content and links.",
     },
     {
-      question: "Will my website be suitable for search engines and mobile devices?",
+      question: "Will my website work on phones and be easy to find online?",
       answer:
-        "We build search-friendly page structures, relevant metadata and responsive layouts into the agreed project. Search rankings depend on many factors, so ongoing SEO and performance improvement are separate considerations.",
+        "Yes. We design for different screen sizes and include search-friendly pages and navigation. We cannot promise a particular search ranking, but we can help give your site a good foundation.",
     },
     {
-      question: "Can my website generate and manage enquiries?",
+      question: "Can my website help me receive more useful enquiries?",
       answer:
-        "We can design contact and service-specific enquiry forms and connect them to the agreed inbox or customer management workflow. We also agree ways to measure successful submissions where suitable analytics are available.",
+        "We can design service-specific forms and clear contact options. Where suitable, we can also connect those enquiries to the way your team manages customers and measure how many forms are successfully received.",
     },
   ] satisfies FaqItem[],
   closing: {
-    heading: "Let's create a website that makes your business easier to discover and work with.",
-    copy: "Tell us about your business, what you want your website to achieve and whether you are starting fresh or replacing an existing site.",
+    heading: "Let's create a website that makes your business easier to discover.",
+    copy: "Tell us about your business and what you'd like your website to do.",
   },
 };
 
@@ -412,154 +409,151 @@ export const rwd03 = {
   serviceParam: "ecommerce",
   seoTitle: "E-commerce Website Development & Online Stores | Rolodex Rebels",
   metaDescription:
-    "Bespoke e-commerce website development: branded online shops, product catalogues, checkout, orders, click and collect and optional POS and stock integrations.",
+    "Bespoke online shops with products, checkout, orders, click and collect and optional connections to your stock and till systems.",
   eyebrow: "Web & Digital Solutions / E-commerce & Retail",
   h1: "E-commerce Website Development & Online Stores",
   supportingHeadline: "Make shopping online feel like your brand.",
   intro: [
-    "We develop bespoke e-commerce websites and branded online shops for retailers, product brands and businesses that sell services, digital products or experiences. From a first online store to a more connected retail website, we plan the shopping experience, product catalogue, checkout and operational integrations around how you sell.",
-    "A successful store needs more than attractive product pages. Customers need to find what they want, understand what they are buying, know the price and availability, and complete their purchase with confidence. Your team needs a reliable way to look after products, orders, payments and fulfilment.",
+    "We build online shops for retailers, product brands and businesses that sell services, digital products or experiences. Your shop should make it easy for customers to find what they want, buy with confidence and know what happens next.",
+    "Behind the scenes, your team needs to look after products, prices, orders and stock. We'll plan the website around how you sell, whether you're opening your first online store or replacing an existing one.",
   ],
   heroImage: "/web-dev/ecommerce-retail.jpg",
   heroImageAlt:
     "Independent British retail workspace preparing curated homeware and artisan products in minimalist kraft packaging on a stone counter",
-  heroCaption: "Branded online stores, catalogues & retail operations",
-  capabilitiesHeading: "Create an online shopping experience that works",
+  heroCaption: "Branded online shops, orders & retail connections",
+  capabilitiesHeading: "Create an online shop that works for your customers",
   capabilities: [
     {
-      title: "Branded storefronts",
-      copy: "Express your brand across home, category, collection and product pages. Make browsing intuitive, with clear navigation, product imagery, useful descriptions and a mobile-friendly purchase journey.",
+      title: "Your branded online shop",
+      copy: "Design welcoming shop, collection and product pages with a clear layout and a shopping experience that works on phones.",
     },
     {
-      title: "Product catalogues and collections",
-      copy: "Organise products into categories and collections, with searchable or filterable listings where appropriate. Manage names, descriptions, images, prices, options and variants such as size, colour or pack size. Consider related products and featured collections as part of the merchandising plan.",
+      title: "Product ranges and options",
+      copy: "Organise products by category or collection, help customers search or filter, and show names, descriptions, photographs, prices and options such as colour, size or pack size.",
     },
     {
-      title: "Shopping and checkout",
-      copy: "Design a clear journey from product selection to basket and checkout. Integrate a suitable payment and commerce provider that meets the agreed business, security and customer requirements. The chosen checkout solution determines supported payment methods, currencies and tax handling.",
+      title: "Shopping baskets and checkout",
+      copy: "Give customers a simple way to choose products and pay through a suitable payment provider. We'll agree the payment methods, currencies and any tax requirements your store needs.",
     },
     {
-      title: "Stock and availability",
-      copy: "Display meaningful availability states, such as in stock, unavailable or made to order, where supported by the chosen catalogue and stock systems. We can scope integration with existing inventory management to help keep website availability aligned with operational stock records.",
+      title: "Stock availability",
+      copy: "Help customers know whether an item is in stock, unavailable or made to order. Where your stock system supports it, we can connect the shop to your existing stock records.",
     },
     {
-      title: "Orders and fulfilment",
-      copy: "Plan order confirmations, order records, preparation, despatch or collection and customer updates. Where needed, connect the storefront to existing order management or fulfilment services. Returns, refunds, delivery pricing and shipping providers are specified according to your business model.",
+      title: "Order management and fulfilment",
+      copy: "Plan how staff receive orders, prepare products, arrange delivery or collection and keep customers informed. We'll agree how delivery costs, returns and refunds work for your business.",
     },
     {
       title: "Customer accounts",
-      copy: "Offer a suitable account experience for customers who need to see their orders, update their information or access agreed benefits. Guest checkout, account requirements and access are determined by the chosen commerce solution and customer journey.",
+      copy: "Give customers a place to see their order history, update their details or access agreed benefits. We can also consider shopping without an account.",
     },
     {
-      title: "Promotions and merchandising",
-      copy: "Use campaign pages, featured collections, promotional pricing or supported discount options to introduce products and encourage purchase. Combine a store with consented customer communications and product launch campaigns where appropriate.",
+      title: "Promotions and featured products",
+      copy: "Highlight new ranges, seasonal offers, featured products and discounts that your shop supports. Plan product launch pages and newsletters customers have chosen to receive.",
     },
     {
-      title: "Store content and media",
-      copy: "Maintain product photography, descriptions, featured products and editorial content through an appropriate catalogue and content management experience. Preview and controlled publication can be included where the chosen system supports it.",
+      title: "Keep your shop up to date",
+      copy: "Give your team the right tools to manage product pictures, descriptions, prices and featured collections, depending on the shop system we choose.",
     },
   ] satisfies TitledCopy[],
   operations: {
-    heading: "Connect online sales to the rest of your operation",
+    heading: "Connect online sales with your physical shop",
     intro:
-      "For businesses that also sell in person, the website can be part of a wider retail journey. Depending on the systems you use and the project's integration scope, we can explore:",
+      "For businesses that sell online and in person, we can explore connections with the systems you already use, including:",
     points: [
-      "Inventory and stock availability across locations.",
-      "Point of sale and in-store or counter sales connections.",
-      "Product catalogues, supplier and purchasing systems.",
-      "Click and collect, delivery, fulfilment and customer notifications, where supported.",
-      "Order reporting, reconciliation and authorised business-system exports.",
+      "Stock levels across shops or locations.",
+      "Tills and point-of-sale (POS) systems.",
+      "Product lists, suppliers and purchasing records.",
+      "Click and collect, delivery and customer order updates.",
+      "Sales reports and information your team needs to check orders and payments.",
     ],
     closing:
-      "These connections are designed around the established systems that own the records. We agree which system is responsible for stock, orders and payment status, and how information should flow between them. We do not suggest replacing a working commerce operation without a good business reason.",
+      "We'll check what your systems can support before agreeing the build. The aim is to make the information your team needs easier to manage, not to replace tools that already work well.",
   },
   moreThanPhysical: {
     heading: "More than physical products",
-    intro: "The right e-commerce experience depends on what you sell.",
     items: [
       {
-        title: "Retail and direct-to-consumer brands",
-        copy: "Clothing, accessories, gifts, homeware, specialist products and curated collections.",
+        title: "Retailers and product brands",
+        copy: "Clothing, gifts, homeware, accessories and specialist products.",
       },
       {
         title: "Food and hospitality",
-        copy: "Menus, order-ahead experiences, collection or delivery options, subject to the relevant ordering and fulfilment arrangements.",
+        copy: "Menus, order-ahead options, local delivery or collection, where suitable ordering tools are available.",
       },
       {
         title: "Professional services and training",
-        copy: "Clearly defined service packages, courses and registrations, with a purchase or enquiry process suited to how the service is delivered.",
+        copy: "Service packages, classes, courses and registrations, with a way to buy or enquire that suits the service.",
       },
       {
-        title: "Digital products and creators",
-        copy: "Product information, appropriate payment and authorised access or delivery of digital materials.",
+        title: "Creators and digital products",
+        copy: "Sell digital materials and arrange suitable access or delivery.",
       },
       {
-        title: "Experiences, attractions and workshops",
-        copy: "Booking, registration or ticket purchase journeys using suitable reservations or ticketing services. Depending on the provider and your requirements, plan capacity, ticket or registration confirmations, check-in and admissions.",
+        title: "Experiences and attractions",
+        copy: "Help customers register, book or buy tickets using a suitable service. Plan capacity, confirmations and check-in where required.",
       },
       {
         title: "Membership businesses",
-        copy: "Where a supported membership and billing solution is appropriate, connect the join or purchase journey to a suitable member experience.",
+        copy: "Let people join and access member benefits, with suitable membership and payment services where agreed.",
       },
     ] satisfies TitledCopy[],
   },
   illustrativeJourney: {
-    heading: "From discovery to fulfilment",
-    label: "Illustrative journey: an independent retail brand",
-    copy: "A customer discovers a collection through a campaign, filters the catalogue, selects a product option and completes checkout with the chosen payment provider. The business receives the confirmed order, prepares it for despatch or collection and provides the customer with the relevant updates. Where the integration has been agreed, stock and reporting can reflect the order through the business systems responsible for those records.",
-    note: "This is the journey we design around. The exact checkout, order and stock functionality depends on the selected commerce platform and integrations.",
+    heading: "From shopping to order fulfilment",
+    label: "Illustrative example: an independent retail brand",
+    copy: "A customer sees a promotion, visits the shop, finds a product in their size and checks out. The business receives the confirmed order, prepares it for delivery or collection and sends the customer an update. If the shop is connected to a suitable stock system, the order can also be reflected in stock records.",
+    note: "We'll agree exactly how the shop, payments, orders and stock will work before we build it.",
     stages: [
-      { step: "01", title: "Discovery", detail: "Customer lands on a collection from search or a campaign" },
-      { step: "02", title: "Catalogue & Options", detail: "Filters products, checks availability and chooses a variant" },
-      { step: "03", title: "Checkout", detail: "Completes purchase through the chosen payment provider" },
-      { step: "04", title: "Order & Fulfilment", detail: "Team prepares despatch or click-and-collect and sends updates" },
-      { step: "05", title: "Stock & Reporting", detail: "Agreed systems reflect the confirmed order record" },
+      { step: "01", title: "Discovery", detail: "Customer sees a promotion and visits your online shop" },
+      { step: "02", title: "Product & Options", detail: "Finds a product, checks availability and chooses their size" },
+      { step: "03", title: "Checkout", detail: "Completes payment through your chosen payment provider" },
+      { step: "04", title: "Order & Fulfilment", detail: "Team prepares delivery or click and collect and sends updates" },
+      { step: "05", title: "Stock & Records", detail: "Where connected, your stock system reflects the confirmed order" },
     ],
   },
   performance: {
-    heading: "Know how your store is performing",
-    paragraphs: [
-      "With appropriate measurement in place, we can help you understand which products and landing pages attract attention, where customers drop out of the purchase journey, which campaigns generate confirmed sales where attribution is available, and where the shopping experience can be improved.",
-      "Our digital growth service can support your store through search visibility, product content, campaigns and regular performance reviews. A click or checkout attempt is not the same thing as a completed sale; reporting should reflect what the connected sources can establish.",
-    ],
+    heading: "Know how your online shop is performing",
+    firstParagraph:
+      "We can help you see which products attract interest, where people leave without buying and which promotions lead to orders when the relevant information is available.",
   },
   related: [
     { label: "Bookings & Reservations", href: "/web-development/bookings" },
     { label: "Customer Management & Portals", href: "/web-development/customer-portals" },
     { label: "Custom Business Solutions", href: "/web-development/business-solutions" },
-    { label: "Digital Marketing & Growth", href: "/web-development/digital-growth" },
+    { label: "Website Management & Support", href: "/web-development/website-management" },
   ] satisfies RelatedLink[],
   faqsHeading: "Frequently asked questions about e-commerce websites",
   faqs: [
     {
       question: "Can you build an online shop for my business?",
       answer:
-        "Yes. We can scope a branded storefront, product catalogue, basket, checkout and order and fulfilment experience. The suitable commerce platform and payment provider depend on what you sell and how you operate.",
+        "Yes. We'll plan your branded shop, products, checkout and order process, then choose suitable tools to support what you sell.",
     },
     {
-      question: "Can my online store connect to my stock and point of sale system?",
+      question: "Can my shop connect to my stock and till system?",
       answer:
-        "We can assess integration with existing inventory and POS systems, including product records, stock availability and order information. We first confirm which system owns each record and whether it offers suitable supported interfaces.",
+        "We can check how your existing stock and point-of-sale systems work and whether they can connect to the online shop we're building for you.",
     },
     {
       question: "Can I offer click and collect as well as delivery?",
       answer:
-        "Where your commerce platform and operating process support it, we can design a collection option alongside despatch or delivery. Collection locations, availability, order preparation and customer notifications are agreed as part of the scope.",
+        "Yes, where the shop and order systems support it. We'll agree collection locations, delivery choices, order preparation and customer updates.",
     },
     {
       question: "Can I manage products, prices and promotions myself?",
       answer:
-        "An appropriate catalogue management experience can let authorised staff manage agreed product descriptions, images, variants, prices and supported promotional options. The exact editing controls depend on the system selected.",
+        "We can include agreed tools for your team to update product details, photographs, prices, options and promotions. The exact features depend on the system chosen.",
     },
     {
-      question: "Can you sell digital products, services or tickets online?",
+      question: "Can I sell digital products, services or tickets online?",
       answer:
-        "We can design purchase or registration journeys for these offerings using appropriate commerce, access or ticketing services. Delivery, entitlements, capacity and payment requirements are assessed separately from physical product fulfilment.",
+        "We can build ways to buy or register for these on your website, using suitable payment, ticketing or membership services. We'll agree how customers receive what they've bought.",
     },
   ] satisfies FaqItem[],
   closing: {
     heading: "Let's talk about what you want to sell.",
-    copy: "Tell us about your products or services, catalogue size, existing stock and order systems, payment requirements and how customers receive what they buy. We'll help define the right storefront, checkout and operational connections for your project.",
+    copy: "Tell us what you sell, how you manage orders today and what you would like your new online store to do.",
   },
 };
 
@@ -569,108 +563,107 @@ export const rwd04 = {
   serviceParam: "bookings",
   seoTitle: "Online Booking & Reservation Systems | Rolodex Rebels",
   metaDescription:
-    "Custom online booking systems for appointments, space and equipment hire, classes and reservations, with availability, enquiries, quotations and scheduling.",
+    "Booking websites for appointments, space and equipment hire, courses and reservations, with availability, enquiries, quotes and scheduling.",
   eyebrow: "Web & Digital Solutions / Bookings & Reservations",
   h1: "Online Booking & Reservation Systems",
   supportingHeadline: "Make it easier to book. Make it easier to manage.",
   intro: [
-    "We develop online booking and reservation systems for businesses that sell time, services, spaces or equipment. From an appointment calendar to a quotation-led hire or venue booking website, we design the customer experience and the staff scheduling process around the same agreed availability and confirmation rules.",
-    "If bookings are scattered between email, phone calls, calendars and spreadsheets, it can become difficult to know who is waiting for a reply, what is available and which reservations are confirmed. Your website can help bring structure to that process.",
+    "We build websites that help customers check availability, request appointments, book services or reserve spaces and equipment. Your team gets a clearer way to organise enquiries, quotes and bookings.",
+    "If you're juggling emails, phone calls, calendars and spreadsheets, we'll help you plan a booking experience that fits how you actually work.",
   ],
   heroImage: "/web-dev/bookings-studio.jpg",
   heroImageAlt:
     "Contemporary London photography and creative hire studio with lighting stands, backdrop and acoustic timber panels ready for a booking",
-  heroCaption: "Availability, enquiries, quotations & scheduling",
+  heroCaption: "Availability, enquiries, quotes & scheduling",
   firstEnquiry: {
     heading: "From someone's first enquiry to a confirmed booking",
     paragraphs: [
-      "Some businesses want customers to request an appointment that staff confirm. Others need quotations, provisional holds or more detailed requirements before they can accept a booking. Some use a suitable online booking provider for immediate confirmation.",
-      "We help identify the right model for your business. Every step should tell customers what has happened and what comes next, without confusing a request or temporary hold with a confirmed reservation.",
+      "Not every service can be booked in the same way. Some businesses let people book an available time. Others need to understand a customer's requirements, prepare a quote or check equipment before confirming.",
+      "We'll agree the right approach for your website. Customers should always know whether they have requested a booking, are waiting for a reply or have a confirmed reservation.",
     ],
   },
-  capabilitiesHeading: "Booking capabilities shaped around your business",
+  capabilitiesHeading: "Booking features shaped around your business",
   capabilities: [
     {
-      title: "Branded enquiry and booking forms",
-      copy: "Ask the questions your team actually needs, whether that is the service, preferred date, duration, number of guests or participants, location or specific requirements. Forms can be tailored to a service and connected to an agreed enquiry workflow.",
+      title: "Enquiry and booking forms",
+      copy: "Ask for the information your team needs, such as the service, date, duration, number of people, location and special requirements.",
     },
     {
       title: "Availability calendars",
-      copy: "Present available times, rooms, staff capacity or equipment where supported by the scheduling system. Let customers see appropriate availability without revealing private details about other bookings.",
+      copy: "Show available times, rooms, staff or equipment where your booking system supports it. Keep other customers' details private.",
     },
     {
-      title: "Resource and schedule management",
-      copy: "Plan the resources you need to deliver each booking, including spaces, staff, equipment, duration, opening hours and agreed buffers between services. Design conflict handling around your scheduling rules to reduce the risk of overlapping reservations.",
+      title: "Manage people, spaces and equipment",
+      copy: "Plan opening hours, service lengths, the resources each booking needs and time between bookings. Help avoid two customers booking the same resource at the same time.",
     },
     {
-      title: "Enquiry inbox and follow-up",
-      copy: "Bring structured booking requests into an appropriate work inbox, with status, follow-up ownership and customer details. Help your team identify new requests, outstanding work and what needs attention.",
+      title: "Manage enquiries",
+      copy: "Give your team a place to see new requests, who is looking after them and what needs a reply.",
     },
     {
-      title: "Quotations and options",
-      copy: "For services that must be priced individually, use a quotation workflow that can capture requirements, options and agreed revisions. Distinguish a quoted service from an accepted booking and keep the relevant details together.",
+      title: "Quotations",
+      copy: "Prepare a price based on the customer's requirements, offer different options and keep track of changes before the customer decides.",
     },
     {
-      title: "Provisional holds and confirmations",
-      copy: "Where the operating model calls for it, reserve a suitable time or resource provisionally while the customer considers a quotation. Apply agreed hold-expiry, confirmation, amendment or cancellation rules. Instant booking and online deposits are separate requirements, not assumptions.",
+      title: "Temporary reservations and confirmations",
+      copy: "If appropriate, hold a time, space or item while a customer considers a quote. We'll agree how long holds last, when a booking is confirmed and how changes or cancellations are handled. Instant booking and online deposits depend on the agreed booking and payment services.",
     },
     {
       title: "Customer records and booking history",
-      copy: "Connect requests and agreed bookings to appropriate customer records, so staff can understand enquiries and previous activity without searching through unrelated correspondence.",
+      copy: "Keep relevant customer details and previous bookings together so your team can follow up more easily.",
     },
     {
-      title: "Communications and reminders",
-      copy: "Plan acknowledgements, booking confirmations, changes and reminders with an appropriate communication integration. Agree which messages are automatic, who receives them and which actions require a member of staff.",
+      title: "Messages and reminders",
+      copy: "Plan enquiry acknowledgements, confirmations, booking changes and reminders, using suitable communication tools.",
     },
     {
-      title: "Operational visibility",
-      copy: "Give staff the appropriate schedule and work views for upcoming activity. Where supported, reporting can help explain demand, booking volumes, enquiry conversion and resource utilisation, along with their data coverage.",
+      title: "See what's happening",
+      copy: "Give your staff a schedule and a view of outstanding enquiries. Where reporting is supported, understand demand, booked times and how well rooms, equipment or other resources are being used.",
     },
   ] satisfies TitledCopy[],
   whoCanBenefitHeading: "Who can benefit?",
   whoCanBenefit: [
     {
-      title: "Health, beauty and wellness businesses",
-      copy: "Appointment requests, service selection and availability based on appropriate scheduling and privacy requirements.",
+      title: "Health, beauty and wellness",
+      copy: "Appointments, available times and service selection.",
     },
     {
       title: "Photography, recording and creative studios",
-      copy: "Space hire, project enquiries, time slots, quotations and booking confirmations.",
+      copy: "Space hire, project enquiries, time slots and quotes.",
     },
     {
-      title: "Equipment and resource hire",
-      copy: "Availability, hire periods, item/resource selection and quotation-based reservations.",
+      title: "Equipment hire",
+      copy: "Choose items, request hire dates and receive a quote.",
     },
     {
-      title: "Fitness and training providers",
-      copy: "Class schedules, registrations and capacity management with a suitable booking or ticketing service.",
+      title: "Fitness and training",
+      copy: "Class schedules, registrations and available places.",
     },
     {
       title: "Professional services",
-      copy: "Consultation requests, appointment scheduling and customer follow-up.",
+      copy: "Consultations, appointment requests and customer follow-up.",
     },
     {
       title: "Hospitality and venues",
-      copy: "Space bookings, group enquiries, reservations and service requirements.",
+      copy: "Space bookings, group requests and service requirements.",
     },
   ] satisfies TitledCopy[],
   illustrativeJourney: {
-    heading: "A booking workflow that reflects your business",
-    label: "Illustrative journey: an equipment hire business",
+    heading: "A booking process that works like your business",
+    label: "Illustrative example: an equipment hire business",
     steps: [
-      "A customer browses equipment options and submits the dates and requirements that matter to them.",
-      "The team sees a structured request and checks resource availability and existing reservations.",
-      "A quotation is prepared, and the relevant equipment may be held provisionally under the agreed rules.",
-      "When the customer accepts and any required terms are satisfied, the booking can be confirmed and reflected in the team's schedule.",
-      "The business can manage changes, prepare the hire and communicate with the customer through the agreed workflow.",
+      "A customer browses equipment and requests the dates they need.",
+      "The team checks what is available and whether other bookings conflict.",
+      "The team prepares a quote and may hold the equipment while the customer decides.",
+      "Once the customer accepts the quote and completes the agreed steps, the team confirms the booking.",
+      "Staff prepare the hire and keep the customer informed.",
     ],
-    note: "This example illustrates a quotation-led model. An appointment business might instead offer a simpler available-slot request, while an attraction could use a ticketing or reservation provider for immediate purchase.",
+    note: "We can plan a simpler appointment process or a more detailed quotation and booking process, depending on your business.",
   },
   connectBookings: {
     heading: "Connect bookings with the rest of your business",
     paragraphs: [
-      "We can explore appropriate links between booking requests, customer records, payments or deposits, calendars, service delivery and performance reporting. Before agreeing the integration, we establish who controls the availability record, what counts as a confirmed booking, what information can be shown publicly, and how cancellations or changes should be handled.",
-      "Start with a website enquiry and scheduling experience, or discuss a more connected workflow as part of your project.",
+      "We can explore connections with suitable calendars, customer records, payments, deposits and reports as part of your new website. We'll agree who manages availability and how bookings are confirmed before building those connections.",
     ],
   },
   related: [
@@ -682,34 +675,34 @@ export const rwd04 = {
   faqsHeading: "Frequently asked questions about online booking systems",
   faqs: [
     {
-      question: "Can customers check availability and book through my website?",
+      question: "Can customers check availability and book online?",
       answer:
-        "We can provide a customer-facing availability or booking journey, depending on the scheduling system. Businesses can choose a request-and-confirm model or scope an immediate confirmation journey with a suitable booking provider.",
+        "Yes, where the chosen booking system supports it. You can choose a request that your staff confirm, or an immediate booking where the necessary services are available.",
     },
     {
-      question: "Can I take booking enquiries and issue quotations instead of accepting instant bookings?",
+      question: "Can I send quotes instead of accepting instant bookings?",
       answer:
-        "Yes. A quotation-led workflow can capture the customer's requirements, check resource availability, record options and revisions, and confirm the booking once the agreed conditions are met.",
+        "Yes. We can design a process where customers send their requirements, your team checks availability and prepares a quote, and the booking is confirmed once everything is agreed.",
     },
     {
-      question: "Can one booking system manage multiple rooms, staff or equipment items?",
+      question: "Can one website manage bookings for multiple rooms, staff or equipment items?",
       answer:
-        "We can scope resource-specific availability, duration, capacity and scheduling rules. The project defines how conflicts, provisional holds, buffers and cancellations are handled by the responsible scheduling system.",
+        "We can plan for different resources, opening hours, booking lengths and available places. We'll check how your scheduling system handles overlapping bookings, temporary holds and changes.",
     },
     {
       question: "Can customers pay a deposit when booking?",
       answer:
-        "A deposit or online payment may be included through a suitable provider. Payment timing, confirmation rules, refunds and cancellations need to be agreed; a submitted request must not be presented as a confirmed booking.",
+        "This can be included with a suitable payment provider. We'll agree when the deposit is taken, what confirms a booking and how refunds or cancellations work.",
     },
     {
-      question: "Can a booking system help my team manage reminders and schedules?",
+      question: "Can it help my team manage schedules and reminders?",
       answer:
-        "We can scope staff schedule views, structured request management and relevant notifications or reminders through agreed integrations. Access and communication rules depend on your business process.",
+        "We can include agreed schedule views, enquiry management and customer reminders where the chosen systems support them.",
     },
   ] satisfies FaqItem[],
   closing: {
     heading: "Tell us how bookings work in your business.",
-    copy: "What do you book? How many people or resources are involved? How do you confirm availability and manage requests today? Tell us what you want customers and staff to be able to do, and we can discuss the right solution.",
+    copy: "What do you book, and what would make life easier for your staff and customers? Let's plan a website around it.",
   },
 };
 
@@ -719,74 +712,71 @@ export const rwd05 = {
   serviceParam: "customer-portals",
   seoTitle: "Custom Customer Portals & Client Management | Rolodex Rebels",
   metaDescription:
-    "Bespoke customer and client portals, secure accounts, enquiry management, membership resources, order history and integrated customer workflows.",
+    "Give customers secure accounts to see requests, bookings, orders, documents and membership resources through a website built for your business.",
   eyebrow: "Web & Digital Solutions / Customer Management & Portals",
   h1: "Custom Customer Portals & Client Management",
   supportingHeadline: "Build better relationships beyond the first enquiry.",
   intro: [
-    "We develop custom customer portals and client management experiences for businesses that want to give customers a useful signed-in space. Whether you need structured enquiry management, client accounts, member resources or access to service and order information, we design the experience around the information your customers and staff are authorised to use.",
-    "Customers often need more than a public website. They may need to submit a request, check the progress of a service, access a document, update their details or return to information you have shared with them. Your team may need to see the relevant customer history and keep track of what needs to happen next.",
+    "We build websites that give customers a useful, private place to sign in and access the services they need. They could check a booking, find a document, see an order or manage a request.",
+    "We'll design the customer account area, often called a customer portal, around your business and the information customers are allowed to see. Give your team an easier way to keep track of customer requests and follow up.",
   ],
   heroImage: "/web-dev/customer-portals.jpg",
   heroImageAlt:
     "Professional services consultant and client discussing a project at an oak table in a bright modern London office",
-  heroCaption: "Signed-in accounts, client resources & role permissions",
+  heroCaption: "Private customer accounts, resources & staff follow-up",
   moreUseful: {
     heading: "Make every customer interaction more useful",
     paragraphs: [
-      "When important information is scattered across inboxes, spreadsheets and disconnected tools, customers can find themselves repeating details they have already provided. Your team may spend time locating correspondence or checking the progress of a request.",
-      "A well-designed customer experience brings the right information and actions together. Customers should know how to make a request, where to find the information they need and what happens next. Staff should have a practical way to manage the work behind those interactions.",
+      "If customer information is spread across emails, spreadsheets and different systems, staff may spend time looking for details and customers may need to ask the same questions repeatedly.",
+      "A well-designed customer account area makes it easier for people to see what's happening and helps your team know what needs attention.",
     ],
   },
-  capabilitiesHeading: "Customer-facing and staff-facing capabilities",
+  capabilitiesHeading: "Features for your customers and your team",
   capabilities: [
     {
       title: "Customer and contact records",
-      copy: "Organise the customer information your business genuinely needs, such as contact details, company relationships, enquiry history and agreed service activity. Design around appropriate access, consent and retention requirements rather than collecting information without a clear purpose.",
+      copy: "Keep the useful details your team needs, including contact information, enquiries, business relationships and service history. Agree what information can be collected, who can see it and how long it is kept.",
     },
     {
-      title: "Enquiry and request management",
-      copy: "Capture structured enquiries from your website and direct them to the agreed team or workflow. Include categories, status, follow-up responsibilities and relevant customer context where required, so your team can see which requests need attention.",
+      title: "Enquiries and requests",
+      copy: "Send website enquiries to the right person or team. Help staff see new requests, who is managing them and which need a follow-up.",
     },
     {
       title: "Secure customer accounts",
-      copy: "Give customers a suitable signed-in space, using an agreed authentication and account-recovery approach. Show information relevant to that individual or organisation, with appropriate account and staff permissions.",
+      copy: "Give customers their own sign-in and a safe way to recover access. Each customer sees only the information they are allowed to access.",
     },
     {
-      title: "Service and order information",
-      copy: "Depending on the systems involved, a portal can provide information about a customer's submitted requests, bookings, agreed services, order history or progress. Present accurate status from the responsible system, rather than asking customers to interpret an internal workflow.",
+      title: "Services, bookings and orders",
+      copy: "Customers can view relevant requests, bookings, agreed services, previous orders or progress, where your existing systems support it.",
     },
     {
       title: "Documents and resources",
-      copy: "Make appropriate documents, guides, quotations, downloads or other agreed materials available to authorised customers. Design access and publication controls around what each customer is entitled to see.",
+      copy: "Share the right guides, quotes, downloads and documents with the customers who should see them.",
     },
     {
-      title: "Membership and exclusive experiences",
-      copy: "Explore member registration, restricted content, account-based resources and tailored benefits. The appropriate membership, entitlement, renewal or payment service is selected according to the project rather than assumed to be available in every portal.",
+      title: "Member areas",
+      copy: "Let members register, sign in and find exclusive content or resources. We can explore suitable membership, renewal and payment options if your project needs them.",
     },
     {
-      title: "Communication and engagement",
-      copy: "Connect relevant acknowledgements, customer updates and opted-in communications to approved sending channels. Keep service information separate from marketing preferences so customers have a clear experience.",
+      title: "Customer communications",
+      copy: "Keep people up to date with requests, bookings or service information. Customers can choose whether they want to receive marketing emails separately.",
     },
     {
-      title: "Staff and organisation access",
-      copy: "Define the roles staff need to manage content, customers, enquiries or authorised reports. Staff who need one part of the system should not automatically be able to access unrelated customer or financial information.",
+      title: "Staff access",
+      copy: "Give different staff access to the tools and information they need for their jobs, rather than giving everyone access to all customer or financial information.",
     },
   ] satisfies TitledCopy[],
   portalJourney: {
-    heading: "A portal that reflects your customer journey",
-    intro:
-      "The right solution could be a straightforward account area, a client service portal, a member resource website or a specialist customer experience connected to your existing systems.",
-    label: "Illustrative journey: a training provider",
-    copy: "A customer discovers a course on the public website, submits an enquiry or registers through the agreed system. Once the appropriate account or access entitlement is established, they can sign in to see the information they are permitted to access, such as their course details, resources or communications. The training team can track relevant enquiries and follow-up activity within its authorised workflow.",
+    heading: "A customer account area that suits your business",
+    label: "Illustrative example: a training provider",
+    copy: "A customer finds a course on your website and registers through the agreed booking or registration system. Once their account is set up, they can sign in to find their course details, resources and relevant updates. Staff can see enquiries and follow up with the appropriate people.",
     closing:
-      "The benefit is not another login screen. It is a digital service that is easier to use from the first interaction through to the customer's ongoing relationship with the business.",
+      "Whether you need a simple account area or a more specialised member website, we'll work out which features are useful.",
   },
   connectWithoutRebuilding: {
-    heading: "Connect the experience without rebuilding your business systems",
+    heading: "Work with the systems you already use",
     paragraphs: [
-      "If you already have customer management, booking, membership, commerce or document systems, we explore how the website or portal can work with them. We establish which records and operations the existing systems own, which data can be displayed and which actions should be available to customers or staff.",
-      "A portal is a separate level of functionality from a public marketing website. Its permissions, information, integrations and ongoing support are agreed and tested as part of the individual project.",
+      "If you have a customer management, booking, membership, shop or document system, we'll check how it can connect to the website we're building for you. We'll agree what customers and staff need to see and do, and test that they can only access the appropriate information.",
     ],
   },
   related: [
@@ -800,32 +790,32 @@ export const rwd05 = {
     {
       question: "What is a customer portal?",
       answer:
-        "A customer portal is a signed-in area where customers can access relevant information or services, for example their requests, bookings, resources or order history. It is designed around the actions and information available to that customer.",
+        "It's a private part of your website where customers sign in to find information or use services, such as checking requests, bookings, documents or orders.",
     },
     {
-      question: "Can customers view their documents or service progress online?",
+      question: "Can customers view documents or see the progress of a service online?",
       answer:
-        "We can scope authorised documents, downloads and service-status views from suitable systems. The portal must show only information the signed-in customer is entitled to access; secure access and data ownership are agreed and tested.",
+        "Yes, where suitable systems support it. We'll agree what customers are allowed to see and make sure those documents and updates are kept private.",
     },
     {
-      question: "Can you create a membership website with restricted resources?",
+      question: "Can you create a membership website with exclusive resources?",
       answer:
-        "Yes, where appropriate. We can plan member registration, account access and restricted resources around suitable membership and entitlement services. Renewal, billing and access rules are separate scoped requirements.",
+        "Yes. We can plan member sign-in, registration and private content. We'll agree any membership payments, renewals or access rules separately.",
     },
     {
-      question: "Can the portal connect to our current CRM or booking system?",
+      question: "Can the website connect to our existing customer management or booking system?",
       answer:
-        "We assess the existing system's supported interfaces and permissions before recommending a connection. We agree the source of customer records and the actions that the portal should allow.",
+        "We can explore that as part of the website build. We'll check which information and actions your existing tools can safely share.",
     },
     {
-      question: "Do I need a portal if I only want to manage website enquiries?",
+      question: "Do I need a portal just to manage website enquiries?",
       answer:
-        "Not necessarily. A structured enquiry form, appropriate inbox and staff follow-up process may be all you need. A signed-in portal makes sense when customers need to return, view information or carry out further actions.",
+        "Not necessarily. A good enquiry form and a clear staff inbox may be enough. A customer portal is useful when people need to come back and access information or services themselves.",
     },
   ] satisfies FaqItem[],
   closing: {
     heading: "Tell us what you want your customers to be able to do.",
-    copy: "Whether you are managing enquiries manually or looking for a more useful signed-in customer experience, we can discuss your current process, the information your customers need and the right scope for your website or portal.",
+    copy: "Let's discuss the website or private customer area you need, and how it can make everyday work easier.",
   },
 };
 
@@ -833,95 +823,95 @@ export const rwd06 = {
   id: "RWD-06",
   path: "/web-development/business-solutions",
   serviceParam: "business-solutions",
-  seoTitle: "Custom Business Software & Website Integrations | Rolodex Rebels",
+  seoTitle: "Custom Website Features & Business Integrations | Rolodex Rebels",
   metaDescription:
-    "Tailored business web applications and website integrations connecting customer enquiries, bookings, stock, commerce, service workflows and reporting.",
+    "Build a website that connects to your business tools, with custom features for enquiries, bookings, sales, stock, customer accounts and reporting.",
   eyebrow: "Web & Digital Solutions / Custom Business Solutions",
-  h1: "Custom Business Software & Website Integrations",
+  h1: "Custom Website Features & Business Integrations",
   supportingHeadline: "Technology that works the way your business works.",
   intro: [
-    "We develop tailored web applications and website integrations for businesses that need to connect customer-facing activity to their existing software or operational workflows. Whether your challenge is repeated data entry, disconnected sales and stock, complicated service requests or approvals, we start by understanding the process and what a practical solution needs to do.",
-    "Not every business challenge can be solved by a standard website, and not every business needs another piece of software.",
+    "Some businesses need more than a website that explains their services. They need customers to place orders, book resources, request quotes or see the progress of their work online — while their team can manage the activity behind the scenes.",
+    "We build websites with features that fit your business and connect to suitable tools you already use. We focus on the work you want your website to help you do, not on selling you another piece of software.",
   ],
   heroImage: "/web-dev/business-solutions.jpg",
   heroImageAlt:
     "Independent business operations workspace with organised studio equipment, shelving and a clean timber workstation",
-  heroCaption: "Connected workflows, integrations & tailored web apps",
+  heroCaption: "Custom website features & connected business tools",
   startWithProblem: {
     heading: "Start with the problem, not the software",
     paragraphs: [
-      "Does your website capture requests that staff then re-enter into another system? Are sales, stock and fulfilment information difficult to reconcile? Are quotations, bookings and customer communications spread across several tools? Do people need to call you simply to find out the status of their own request?",
-      "These are business problems. The right technology should make the process clearer for customers and staff, reduce unnecessary manual work where possible and preserve the systems that already serve your business well.",
+      "Do staff have to copy enquiries from email into another system? Is it difficult to keep track of sales, stock or bookings? Are customers calling just to find out the progress of a request?",
+      "Tell us where time is being wasted or customers are getting stuck. We'll look at what your new website could do to make things easier.",
     ],
   },
-  capabilitiesHeading: "Connect the capabilities your business needs",
+  capabilitiesHeading: "Make your website work with your business",
   capabilities: [
     {
-      title: "Enquiries and workflows",
-      copy: "Turn website submissions into structured work that your team can manage. Define what information is required, which team receives it, what action comes next and how customers are kept informed. Scope rules for assignment, reminders and follow-up where they add value.",
+      title: "Enquiries and follow-up",
+      copy: "Collect the right information in your website forms and direct it to the right person. Let staff see who's looking after each request and what needs to happen next. Where helpful, set up reminders.",
     },
     {
-      title: "Scheduling and service delivery",
-      copy: "Connect service requirements, availability, quotations and booking activity to appropriate planning systems. For more complex or recurring services, explore repeat requests, request revisions, approval steps, service sessions, supplier assignments, operational instructions and printable service sheets where supported by the selected solution.",
+      title: "Bookings and service delivery",
+      copy: "Connect requests, availability, quotes and schedules. More complex services might use repeat bookings, changes to requests, approvals, staff or supplier assignments, preparation instructions and printable service sheets, where the chosen systems support them.",
     },
     {
-      title: "Commerce and payments",
-      copy: "Connect an online store, purchase or service booking experience to an appropriate checkout, order and payment provider. Define confirmed transactions, order status, fulfilment and the relevant reporting needs. Use supported integrations instead of building unnecessary payment infrastructure.",
+      title: "Online sales and payments",
+      copy: "Connect a shop or booking experience to suitable checkout and payment services. Help your team manage confirmed orders, delivery, collections and relevant reports.",
     },
     {
-      title: "Inventory and retail operations",
-      copy: "Explore links to stock records, catalogues, purchasing, suppliers, receiving, fulfilment and point of sale when the business requires them. Agree which system is responsible for each type of record to avoid conflicting stock or sales information.",
+      title: "Stock and retail",
+      copy: "Explore links to product lists, stock, suppliers, purchasing, goods received and tills. Agree which tools keep the stock and sales records so your team isn't managing different versions of the same information.",
     },
     {
-      title: "Customer portals and permissions",
-      copy: "Create secure customer or staff experiences that expose agreed requests, resources, documents and actions. Design access around business roles and the information each person is permitted to see.",
+      title: "Customer accounts",
+      copy: "Build private areas where customers or staff can see the right requests, resources, documents and actions for their jobs.",
     },
     {
-      title: "Communication and notifications",
-      copy: "Connect customer acknowledgements, updates, opted-in newsletters and campaign journeys to suitable communication services. Agree triggers, delivery channel, consent and ownership before automating a message.",
+      title: "Messages and updates",
+      copy: "Connect website acknowledgements, service updates, reminders and newsletters to appropriate communication tools. Agree which messages should be sent automatically and which need staff approval.",
     },
     {
-      title: "Reporting and business intelligence",
-      copy: "Bring together relevant website and operational measures through appropriate authorised data connections. Identify what the business needs to understand, from campaign response and enquiries to service activity, orders or reconciled reporting. Where financial reporting is required, scope appropriate read-only reports or authorised exports and reconciliation integrations rather than creating a new financial ledger.",
+      title: "Business reports",
+      copy: "Help your team see useful information about website enquiries, marketing, bookings, orders and service activity. Where appropriate, connect existing authorised financial reports or exports rather than building a new accounting or payment system.",
     },
     {
-      title: "Specialist web applications, API and CRM integrations",
-      copy: "If your business already uses established third-party software, we assess its available interfaces and identify whether to connect it, retain a manual handoff or commission a targeted development. We agree supported functions, permissions, reliability and maintenance before committing the integration.",
+      title: "Connect existing business tools",
+      copy: "Check whether your current customer management, scheduling or other business software can work with the new website. If it can't, we'll discuss a practical alternative rather than promise a connection that won't work.",
     },
   ] satisfies TitledCopy[],
   workflowTable: {
-    heading: "See the difference in a real-world workflow",
-    label: "Illustrative journey: a studio and event-space hire business",
+    heading: "See how it could work in practice",
+    label: "Illustrative example: a studio and event-space hire business",
     rows: [
       {
-        customer: "Explore the spaces, equipment, facilities and availability.",
-        business: "Manage the approved content, images and available resources.",
+        customer: "Looks at the spaces, equipment, facilities and available times.",
+        business: "Keeps the website's approved pictures and details up to date.",
       },
       {
-        customer: "Submit event or project dates and requirements.",
-        business: "Receive a structured enquiry and check conflicts or capacity.",
+        customer: "Sends the dates and requirements for an event.",
+        business: "Reviews the enquiry and checks availability.",
       },
       {
-        customer: "Receive a tailored quotation.",
-        business: "Prepare options, record changes and hold the appropriate resource when required.",
+        customer: "Receives a tailored quote.",
+        business: "Prepares options, records changes and holds a space if needed.",
       },
       {
-        customer: "Accept the agreed offer and complete any required steps.",
-        business: "Confirm the booking according to the agreed rules and update the operational schedule.",
+        customer: "Accepts the quote and completes the agreed steps.",
+        business: "Confirms the booking and updates the schedule.",
       },
       {
-        customer: "Receive relevant information before the visit.",
-        business: "Prepare the service, coordinate staff or suppliers and send authorised updates.",
+        customer: "Receives information before the visit.",
+        business: "Prepares the space, coordinates staff or suppliers and sends updates.",
       },
     ],
     closing:
-      "Where appropriate, connect measurement so the business can understand which pages and channels generate enquiries and what becomes a confirmed booking. This example illustrates the kind of connected process we can design; the exact integrations and automated steps are defined for each project.",
+      "With suitable reporting, the business can also see which promotions and website pages generate enquiries and which become bookings.",
   },
   fitsToday: {
-    heading: "A solution that fits today and has room to develop",
+    heading: "A solution that fits your business today",
     paragraphs: [
-      "We start by understanding the current process, the systems and people involved, the data that moves between them and the outcome you need. From there, we define the simplest reliable solution, identify which existing capabilities can be reused and decide where bespoke development is genuinely justified.",
-      "We agree the customer experience, business rules, information boundaries, required integrations and how the completed journey will be tested. If a dependency cannot yet support a requirement, we discuss a suitable alternative rather than promising functionality the system cannot deliver.",
+      "We'll agree what's important, what your existing tools can do and where your website needs a custom feature. We can start with a small set of useful features and plan further work as your business grows.",
+      "Custom features and business connections are offered as part of the websites we build.",
     ],
   },
   related: [
@@ -930,37 +920,37 @@ export const rwd06 = {
     { label: "Bookings & Reservations", href: "/web-development/bookings" },
     { label: "Customer Management & Portals", href: "/web-development/customer-portals" },
   ] satisfies RelatedLink[],
-  faqsHeading: "Frequently asked questions about business software and integrations",
+  faqsHeading: "Frequently asked questions about website integrations",
   faqs: [
     {
-      question: "Can you connect my website to our existing business software?",
+      question: "Can you connect my new website to our existing software?",
       answer:
-        "We can assess supported integrations, including customer, booking, commerce and stock systems. We first establish access, data ownership and the actions that each system permits, then agree a reliable integration approach.",
+        "We can look at your existing customer, booking, shop or stock systems and check what connections they support before agreeing the website project.",
     },
     {
-      question: "What is the difference between a bespoke website and custom business software?",
+      question: "What is the difference between a standard website and a connected business website?",
       answer:
-        "A website primarily presents information and gives visitors a way to act. A business web application can also support processes behind those interactions, such as request handling, approvals, scheduling and reporting. We scope only the functions your business requires.",
+        "A standard business website explains what you do and helps customers get in touch. A connected website can also help your team handle tasks such as enquiries, approvals, bookings, orders and reporting.",
     },
     {
-      question: "Can you help automate a manual workflow?",
+      question: "Can you help reduce the manual work our team does?",
       answer:
-        "We can review tasks such as re-entering website enquiries, assigning requests or sending updates and identify which steps are appropriate to automate. Staff approval, record ownership, permissions and exceptions are part of the design.",
+        "Where suitable, yes. For example, we can plan a way for a website enquiry to reach the right person without staff having to type the details in again. We'll agree what should happen automatically and what staff need to check.",
     },
     {
-      question: "Do we need to replace our current systems?",
+      question: "Do we need to replace our existing business systems?",
       answer:
-        "Not necessarily. We prefer to retain systems that serve you well and connect them where suitable interfaces exist. If a system cannot support a requirement, we discuss alternatives rather than assume it must be replaced.",
+        "Not necessarily. We prefer to keep the systems that work well and connect them where possible. If a particular connection won't work, we'll explain the alternatives.",
     },
     {
-      question: "Can we begin with a single process?",
+      question: "Can we start with one feature and add more later?",
       answer:
-        "Yes. We can define a focused first project around a specific customer or staff journey, agree its acceptance criteria and consider additional integrations later.",
+        "Yes. We can plan a new website around the most important customer or staff task first, with room for agreed additions as needed.",
     },
   ] satisfies FaqItem[],
   closing: {
-    heading: "Tell us what is not working as well as it should.",
-    copy: "You do not need to know the technical answer. Explain the process, where effort is being wasted or where customers struggle, and what you want to achieve. We'll work with you to establish the requirements for a practical digital solution.",
+    heading: "Tell us what you wish your website could do.",
+    copy: "You don't need to explain the technical solution. Tell us where your business could save time or make life easier for customers.",
   },
 };
 
@@ -968,161 +958,163 @@ export const rwd07 = {
   id: "RWD-07",
   path: "/web-development/digital-growth",
   serviceParam: "digital-growth",
-  seoTitle: "SEO, Digital Marketing & Growth Intelligence | Rolodex Rebels",
+  seoTitle: "Digital Marketing & SEO for Websites We Build | Rolodex Rebels",
   metaDescription:
-    "Website SEO, search visibility, digital campaigns, conversion tracking, website analytics and practical growth reporting for businesses.",
+    "Optional SEO, digital marketing, campaigns and helpful website reports for websites built by Rolodex. Help more customers discover your new site.",
   eyebrow: "Web & Digital Solutions / Digital Marketing & Growth",
-  h1: "SEO, Digital Marketing & Growth Intelligence",
+  h1: "Digital Marketing & SEO for Websites We Build",
   supportingHeadline: "Get discovered. Understand what works. Keep growing.",
   intro: [
-    "We help businesses improve website discovery and understand what their digital marketing achieves through search engine optimisation (SEO), campaign content, website analytics and growth reporting. Whether you are launching a new site or improving an existing one, we focus on the pages, search queries, customer journeys and outcomes that matter to your business.",
-    "A great website is the beginning, not the end. If the right people cannot find it, understand what you offer or take the next step, its potential is limited.",
+    "Building a great website is only the beginning. The right people need to find it, understand what you offer and take the next step.",
+    "For websites we build, we offer optional digital marketing and search engine optimisation (SEO) support to help customers discover your business. We can also help you understand how your website is performing and where it could improve.",
   ],
   heroImage: "/web-dev/digital-growth.jpg",
   heroImageAlt:
     "Two digital strategists sketching a customer journey and search structure on paper beside a laptop in a bright studio",
-  heroCaption: "Search visibility, campaigns & actionable analytics",
+  heroCaption: "Optional SEO, campaigns & clear reporting for websites we build",
   findYou: {
-    heading: "Make it easier for the right customers to find you",
+    heading: "Help the right customers find your website",
     items: [
       {
-        title: "Search strategy and SEO",
-        copy: "Understand the services, topics, products and questions that matter to your potential customers. Plan relevant pages and useful content, with clear titles, descriptions, structured navigation and internal linking. Where appropriate, research search demand, track relevant keyword and page movement, compare search performance and identify gaps in the website's content.",
+        title: "Search engine optimisation (SEO)",
+        copy: "Understand what customers search for and plan useful pages around their needs. Improve how pages are named, written and linked together, and review which searches and pages bring people to your website.",
       },
       {
-        title: "Technical website performance and SEO audits",
-        copy: "Review mobile usability, indexing, page speed, Core Web Vitals where available, broken journeys and other technical issues that can affect access to the site or how search engines understand it. Prioritise improvements to the pages and problems that matter to your business, rather than treating a technical score as an outcome on its own.",
+        title: "Website performance",
+        copy: "Check that pages load well, work on phones, have working links and can be found by search engines. Focus on improvements that make a difference for customers.",
       },
       {
-        title: "Local and service discovery",
-        copy: "Where your business serves specific locations or communities, establish relevant service and location information and appropriate online profiles. Focus on useful, accurate content that helps potential customers understand what you offer, rather than publishing repetitive pages for search engines.",
+        title: "Local discovery",
+        copy: "If your business serves particular areas, help customers find accurate information about your services and locations.",
       },
       {
-        title: "Content and editorial planning",
-        copy: "Identify subjects and customer questions worth addressing, from service explanations and product guides to news, resources and relevant campaigns. Give each piece of content a purpose: discovery, consideration, enquiry, booking, purchase or retention.",
+        title: "Useful content",
+        copy: "Plan service explanations, product guides, articles and answers to common questions that help customers choose your business.",
       },
     ] satisfies TitledCopy[],
   },
   campaigns: {
-    heading: "Create campaigns with a destination and a purpose",
-    intro:
-      "Marketing becomes more useful when it connects to a clear customer journey. A campaign should have something meaningful for people to discover or do when they arrive.",
+    heading: "Create campaigns that lead somewhere",
     items: [
       {
-        title: "Campaign and launch websites",
-        copy: "Design focused landing pages, microsites and branded promotional experiences for product launches, seasonal promotions, events or business campaigns. Compact branded link pages and digital business cards can give customers a single destination for your key services, contact details, offers and social channels. Plan the message, content, offer and desired action together.",
+        title: "Campaign and launch pages",
+        copy: "Create focused pages on your Rolodex-built website, or a separately agreed new campaign website, for product launches, seasonal promotions or events. Make it clear what people should do next.",
       },
       {
-        title: "Customer communications",
-        copy: "Build relevant content and opted-in newsletter journeys that keep customers informed, introduce products and services, and encourage return visits. Use appropriate communication tools and consent controls.",
+        title: "Digital business cards and link pages",
+        copy: "Give customers one branded place to find your key services, contact details, offers and social links.",
+      },
+      {
+        title: "Email newsletters",
+        copy: "Plan useful updates, product news or offers for customers who've chosen to hear from you. Use suitable communication tools and respect their preferences.",
       },
       {
         title: "Social and digital promotion",
-        copy: "Plan creative assets, messaging, landing pages and the connection between organic or paid activity and the website. Campaign management and advertising spend are agreed separately when required.",
+        copy: "Plan the words, imagery, website pages and customer actions around a promotion. Campaign management and advertising costs are agreed before any work or spend.",
       },
       {
-        title: "Email, campaign and channel measurement",
-        copy: "When appropriate data sources are connected, review campaign responses, newsletter engagement and how website activity differs by source, campaign, page and audience context. Understand what can be attributed, what is only an observed response and where further evidence is needed.",
+        title: "See how campaigns perform",
+        copy: "With the right information available, review newsletter responses, website visits and the actions customers take afterwards.",
       },
     ] satisfies TitledCopy[],
   },
   businessTerms: {
     heading: "Understand your website in business terms",
     intro:
-      "Reports should support decisions, not simply present a collection of numbers. With authorised analytics, search and other appropriate data connections (such as Google Analytics 4 and Google Search Console where available), we can help you examine:",
+      "We use the information available from the websites we build to help answer practical questions. Instead of giving you a report full of complicated numbers, we'll explain what the results mean and what you could do next.",
     rows: [
       {
         question: "How are people finding us?",
-        evidence: "Traffic sources, search impressions and clicks, campaigns, referrals and landing pages.",
+        evidence: "Search results, social media, emails, other websites and campaign links.",
       },
       {
         question: "What are people interested in?",
-        evidence: "Search queries, popular pages, product or service interest and engagement.",
+        evidence: "The pages, products, services and searches attracting attention.",
       },
       {
         question: "Is the website working well?",
-        evidence: "Technical quality, indexing, page performance, mobile experience and broken customer journeys.",
+        evidence: "How quickly pages load, phone usability, whether pages can be found and whether links and forms work.",
       },
       {
         question: "Are visitors taking the next step?",
-        evidence: "Measured calls to action, enquiry submissions, bookings or confirmed sales where supported.",
+        evidence: "Enquiries, bookings and completed purchases where we can measure them.",
       },
       {
-        question: "Which marketing activity is useful?",
-        evidence: "Campaign and channel performance, outcomes where attributable, and clearly identified gaps in the data.",
+        question: "Which marketing is helping?",
+        evidence: "Visits and results linked to campaigns or newsletters where the information supports it.",
       },
       {
         question: "What should we improve next?",
-        evidence: "Prioritised content, search, performance and conversion opportunities, with a way to measure the result.",
+        evidence: "Changes to content, pages or campaigns that could help more customers find you or take action.",
       },
     ],
     closing:
-      "We distinguish a visit, a button click, an enquiry, a booking and a confirmed purchase. They are different business outcomes. Reporting should reflect the source, coverage and limitations of the information available, not assume that everything can be attributed to a campaign.",
+      "We make a clear distinction between a website visit, a click, an enquiry, a booking and a completed sale. Sometimes the available information can't show exactly how a customer found you, and we'll say so.",
   },
   cycle: {
     heading: "From reports to practical improvements",
     steps: [
       {
         title: "Measure",
-        copy: "Establish the agreed website goals and a reliable baseline using the available data.",
+        copy: "Agree what you want to achieve and start with the information we have.",
       },
       {
         title: "Understand",
-        copy: "Identify where visitors are coming from, which pages and campaigns are moving, and where the journey may be falling short. Separate supported findings from ideas that still need testing.",
+        copy: "Look at where people come from, which pages they use and where they may need more help.",
       },
       {
-        title: "Act",
-        copy: "Recommend focused improvements to the content, search setup, campaigns, calls to action or technical experience.",
+        title: "Improve",
+        copy: "Recommend changes that could help customers find your business or take the next step.",
       },
       {
         title: "Review",
-        copy: "Assess the result over an appropriate period and decide what to improve next. Not every change will have an immediate or measurable impact; we use the evidence to refine the approach.",
+        copy: "Check whether the changes have helped over time.",
       },
     ] satisfies TitledCopy[],
   },
   illustrativeJourney: {
     heading: "Example: growing enquiries for a service business",
-    label: "Illustrative journey",
-    copy: "A business has carefully designed service pages, but prospective customers are not finding the right ones. Search and website data may reveal that people are finding related pages or searching for questions the website does not yet answer. We can recommend relevant content, improve the links between pages and clarify the enquiry path. With suitable measurement, subsequent performance can help establish whether the changes were useful.",
+    label: "Illustrative example",
+    copy: "Imagine we build a website for a company with several services. Search and website results may show that people are looking for a particular service but struggling to find the right page. We can suggest clearer information, links or a simpler way to make an enquiry. Over time we can review whether those changes helped.",
     closing:
-      "That is the purpose of ongoing growth support: not a promise of a particular ranking or revenue result, but a structured way to discover opportunities and keep improving.",
+      "We cannot guarantee a particular search position or sales result. Our aim is to give you useful information and help you make practical improvements.",
   },
   related: [
     { label: "Business Websites", href: "/web-development/business-websites" },
     { label: "E-commerce & Retail", href: "/web-development/ecommerce" },
     { label: "Website Management & Support", href: "/web-development/website-management" },
   ] satisfies RelatedLink[],
-  faqsHeading: "Frequently asked questions about SEO and digital growth",
+  faqsHeading: "Frequently asked questions about SEO and digital marketing",
   faqs: [
     {
-      question: "Can you help my business website appear in search results?",
+      question: "Can you help my new website appear in search results?",
       answer:
-        "We can review search visibility, content, indexing, site structure and relevant search queries, then prioritise improvements. No provider can guarantee a particular search ranking or that a page will be indexed.",
+        "Yes. We include search-friendly pages in our website projects. If you choose ongoing SEO support for the website we build, we can review how people find it and look for ways to improve. No one can guarantee a particular search ranking.",
     },
     {
-      question: "Can you review an existing website before we rebuild it?",
+      question: "Do you offer SEO or marketing support for a website built by someone else?",
       answer:
-        "Yes. A scoped review can examine available search and analytics data, important landing pages, technical issues and enquiry or purchase journeys. The findings can help decide whether targeted improvements or a redesign are needed.",
+        "Our Web & Digital Solutions marketing and growth support is only available for websites we build. If you're considering a replacement website, we can look at the useful content and search information from your current site as part of planning that project.",
     },
     {
-      question: "Can you help us understand which campaigns generate enquiries and sales?",
+      question: "Can you tell me which marketing brings enquiries or sales?",
       answer:
-        "Where authorised measurement and business outcome data are available, we can connect campaign and website activity to relevant conversions. We distinguish clicks and attempts from completed enquiries, bookings or sales and identify attribution gaps.",
+        "Where the right information is available, we can help you see which campaigns and website pages bring enquiries or completed sales. We'll explain when we can't establish the connection rather than guess.",
     },
     {
-      question: "What information can a digital growth report include?",
+      question: "What will a performance report tell me?",
       answer:
-        "Depending on connected sources, reporting can cover search impressions, clicks and queries, landing pages, traffic sources, website performance, campaign or newsletter engagement and measured conversions. We explain coverage and recommend practical actions.",
+        "Depending on the website and available information, it can show searches, visits, popular pages, newsletter responses, enquiries, sales or bookings — and suggest what to improve next.",
     },
     {
-      question: "Can you help with discovery through AI-assisted search?",
+      question: "Can you help people discover my website through AI search tools?",
       answer:
-        "We can improve clear service explanations, relevant content, crawlable pages and accurate business information so search systems can better understand the website. We treat this as part of useful search optimisation, not a promise of inclusion in any particular AI answer.",
+        "We can make the website we build clear, useful and easy for search services to understand, including AI-assisted search. We cannot promise that a particular search or AI answer will mention your business.",
     },
   ] satisfies FaqItem[],
   closing: {
-    heading: "Let's build a growth plan around your business.",
-    copy: "Whether you are launching a website, improving an existing one or looking for more useful marketing reporting, tell us your objectives, customers, current activities and what you want to measure. We can scope an initial review, a project or an ongoing growth service around those requirements.",
+    heading: "Build a website with room to grow.",
+    copy: "Planning a new website with Rolodex? Let's discuss how you want customers to find it and what ongoing help you'd like.",
   },
 };
 
@@ -1132,78 +1124,63 @@ export const rwd08 = {
   serviceParam: "website-management",
   seoTitle: "Website Hosting, Maintenance & Support | Rolodex Rebels",
   metaDescription:
-    "Business website hosting, ongoing maintenance, security updates, content support, performance monitoring and backup planning tailored to your site.",
+    "Optional hosting, updates, content support, website maintenance and backup arrangements exclusively for websites built by Rolodex.",
   eyebrow: "Web & Digital Solutions / Website Management & Support",
   h1: "Website Hosting, Maintenance & Support",
   supportingHeadline: "Your website should keep working for you after launch.",
   intro: [
-    "We offer business website hosting, maintenance and ongoing support arrangements for new and eligible existing websites. From keeping service pages and images current to coordinating technical updates, integrations and recovery planning, we agree responsibilities around the website your business relies on.",
-    "Your business changes. Your services evolve, products change, new opportunities emerge and customers expect information to be up to date. Your website needs to stay useful throughout that process.",
+    "When we build your website, we can also look after it for you.",
+    "Our hosting, maintenance and ongoing website care are exclusively available for websites built by Rolodex. It's a natural extension of the work we do to design and build your site, helping you keep it useful, up to date and working well as your business changes.",
   ],
   heroImage: "/web-dev/website-management.jpg",
   heroImageAlt:
     "Business owner and digital specialist calmly reviewing a website on a laptop together at a clean desk in a sunlit office",
-  heroCaption: "Hosting, technical upkeep, content care & recovery",
-  capabilitiesHeading: "Look after the website, not just its appearance",
+  heroCaption: "Optional hosting & care exclusively for websites we build",
+  capabilitiesHeading: "Look after your website after launch",
   capabilities: [
     {
-      title: "Hosting, website migration and domain coordination",
-      copy: "Agree appropriate hosting, domain and DNS responsibilities, access arrangements and renewal ownership. Where a project includes managed hosting, establish which services are included and what happens if requirements change.",
+      title: "Website hosting and domain care",
+      copy: "We can arrange hosting for the website we build, help you manage its website address (domain) and agree who looks after renewals. If we're replacing your existing site, we'll plan how to move what you need to the new one.",
     },
     {
-      title: "Software updates and maintenance",
-      copy: "Plan appropriate updates and compatibility checks for the website and its supported integrations. Monitor relevant dependencies and coordinate maintenance where required, while considering the impact on live customer journeys.",
+      title: "Updates and maintenance",
+      copy: "Keep agreed website software up to date, check that important features still work after changes and plan maintenance with your business in mind.",
     },
     {
-      title: "Security and access management",
-      copy: "Agree responsibility for website administration, accounts, permissions and security-related updates. Use appropriately scoped access and define the support arrangements for security incidents or account changes. Security and recovery responsibilities are specific to the agreed solution.",
+      title: "Security and access",
+      copy: "Agree how website administration is managed, who can access it and how security-related issues or account changes will be handled.",
     },
     {
-      title: "Content updates and publishing",
-      copy: "Keep designated service descriptions, team information, portfolios, news, images and campaign pages current. If your website includes content management, we can support your team in using it or agree assistance with routine edits and publishing. More substantial design or functionality changes are scoped separately.",
+      title: "Content updates",
+      copy: "Keep agreed service information, team details, projects, news, images and campaign pages current. We can help your team use the website's editing tools or agree that we make routine changes for you. Major design changes and new features are separate projects.",
     },
     {
-      title: "Media and asset management",
-      copy: "Help maintain the approved images, graphics and downloadable content your website uses. Organise new assets, check appropriate formats and dimensions, and consider image optimisation, accessibility and usage rights as part of the content workflow.",
+      title: "Images and downloads",
+      copy: "Help keep photographs, graphics and documents organised, correctly sized, easy to use and approved for your website.",
     },
     {
-      title: "Technical health and usability",
-      copy: "Review important journeys, broken links and forms, mobile layouts, performance and appropriate indexing signals. Identify problems that might affect customers and agree how they should be prioritised, rather than treating cosmetic changes as a substitute for a working website.",
+      title: "Website health",
+      copy: "Check that important pages load, links and forms work, and the site remains easy to use on phones. Identify issues that could affect customers.",
     },
     {
-      title: "Integration care",
-      copy: "Where your site connects to bookings, commerce, customer accounts or other business systems, agree the scope of monitoring, dependency changes and escalation. Explain which provider or system is responsible for any particular issue and avoid claiming control over services outside the support arrangement.",
+      title: "Connected features",
+      copy: "If we've built a shop, bookings or customer accounts, we'll agree how those website connections are supported and who helps if an outside service has an issue.",
     },
     {
-      title: "Backups and recovery planning",
-      copy: "Where the hosting and application arrangement supports it, agree backup, restore and recovery responsibilities. Confirm the appropriate recovery approach for both website content and connected data rather than assuming that a website backup includes every business system.",
+      title: "Backups and recovery",
+      copy: "Agree what will be backed up and how the website can be restored if something goes wrong. External business systems may need their own backup arrangements.",
     },
   ] satisfies TitledCopy[],
   supportLevels: {
-    heading: "Choose the level of support that suits your team",
-    tiers: [
-      {
-        title: "Managed website",
-        copy: "For businesses that prefer a partner to look after agreed technical upkeep, hosting coordination, maintenance and support.",
-      },
-      {
-        title: "Self-managed content with assistance",
-        copy: "For businesses that want to update agreed content themselves, with access to suitable guidance and an agreed route to request support.",
-      },
-      {
-        title: "Website management and growth",
-        copy: "For businesses that want technical care alongside search, website analytics, content performance and recommendations for improvements. Our Digital Marketing & Growth service can be scoped alongside ongoing website management.",
-      },
-    ] satisfies TitledCopy[],
+    heading: "Choose the support that suits your team",
     closing:
-      "The scope, responsibilities, response arrangements and costs are agreed individually. You should know what is included, what you can manage yourself and how more substantial developments will be estimated and approved.",
+      "We'll agree what's included, who is responsible and what it costs. You should know what your team can manage, what we look after and when a bigger change needs a separate quote.",
   },
   illustrativeExample: {
     heading: "A practical ongoing relationship",
-    label: "Illustrative example",
-    copy: "A professional services company launches a new website. Its team updates agreed project and service information, while scheduled checks help identify issues with links, forms or technical performance. When a new campaign or service is planned, the website partner can assess the required content or development change. Where growth reporting is included, the business can review how the website is performing and agree priorities for the next period.",
-    closing:
-      "The objective is to keep the website relevant, useful and maintainable, with a clear distinction between routine care and new project work.",
+    label: "Illustrative example: a professional services business",
+    copy: "Imagine we've built the company's new website. Its staff can keep agreed service and project information up to date. Where agreed, we check that important pages and forms work. When a new service or campaign is planned, we can discuss what needs changing and how to help customers find it.",
+    closing: "The aim is a website that remains useful long after launch.",
   },
   related: [
     { label: "Business Websites", href: "/web-development/business-websites" },
@@ -1211,36 +1188,36 @@ export const rwd08 = {
     { label: "Digital Marketing & Growth", href: "/web-development/digital-growth" },
     { label: "Custom Business Solutions", href: "/web-development/business-solutions" },
   ] satisfies RelatedLink[],
-  faqsHeading: "Frequently asked questions about website maintenance",
+  faqsHeading: "Frequently asked questions about website hosting and maintenance",
   faqs: [
     {
-      question: "Can you maintain a website that someone else built?",
+      question: "Do you host or maintain websites built by someone else?",
       answer:
-        "We can assess an existing website, its hosting, access arrangements, dependencies and technical condition. We agree the work we can reasonably support before taking responsibility.",
+        "No. We provide hosting, maintenance, content support and ongoing website care only for websites we build. If you'd like us to design and build a replacement for your current website, we can discuss care for the new site.",
     },
     {
-      question: "Can you arrange hosting and transfer my website?",
+      question: "Can you arrange hosting and move my old website over?",
       answer:
-        "We can scope hosting and domain/DNS coordination or a migration. The transition plan identifies access, dependencies, content, redirects, testing and responsibilities before changes take place.",
+        "As part of building a replacement website, we can agree how to move useful content, manage its address and arrange hosting for the new site. We don't offer standalone hosting or website transfers.",
     },
     {
       question: "What does ongoing website maintenance include?",
       answer:
-        "The agreed arrangement can include technical updates, compatibility checks, relevant security and access tasks, health checks and support for integrations. The precise frequency, scope and response arrangements depend on your website and agreement.",
+        "Depending on the arrangement for your Rolodex-built website, it can include agreed software updates, security-related checks, testing links and forms, and support for the website's connections. We'll agree what's included and how support works.",
     },
     {
-      question: "Can I ask you to update content on my website?",
+      question: "Can you help me update content on my website?",
       answer:
-        "Yes. We can agree assistance with routine updates to service information, images, news and other designated content, or support your team in making those updates. New features and major changes are scoped separately.",
+        "Yes, for websites we've built. We can agree help with routine content updates such as service details, images and news, or show your team how to make those changes.",
     },
     {
-      question: "Will my website be backed up and recoverable?",
+      question: "Will my website be backed up?",
       answer:
-        "We agree backup and recovery responsibilities based on the hosting and application setup. We confirm what is covered, including whether connected data needs separate protection, and how recovery should be handled.",
+        "We'll agree backup and recovery arrangements for the site we build. We'll explain what's covered and whether other business systems need separate backups.",
     },
   ] satisfies FaqItem[],
   closing: {
-    heading: "Let's agree the right arrangement for your website.",
-    copy: "Tell us about your website, the systems it uses, what your team manages today and where you need help. We can discuss ongoing support for an eligible existing website or define a suitable management arrangement as part of your new build.",
+    heading: "Let's discuss your new website and how to look after it.",
+    copy: "If you're planning a website with Rolodex, tell us what you need from the site and how much ongoing help you would like. If we have already built your website, get in touch through our existing contact route to discuss your agreed support.",
   },
 };

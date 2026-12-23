@@ -23,8 +23,8 @@ export const webServiceOptions = [
   "Bookings & Reservations",
   "Customer Management & Portals",
   "Custom Business Solutions",
-  "Digital Marketing & Growth",
-  "Website Management & Support",
+  "Digital Marketing & Growth for a Rolodex-built website",
+  "Hosting & Website Support for a Rolodex-built website",
   "Not sure yet",
 ] as const;
 
@@ -36,7 +36,7 @@ export const webServiceParamMap: Record<string, WebServiceOption> = {
   bookings: "Bookings & Reservations",
   "customer-portals": "Customer Management & Portals",
   "business-solutions": "Custom Business Solutions",
-  "digital-growth": "Digital Marketing & Growth",
-  "website-management": "Website Management & Support",
+  "digital-growth": "Digital Marketing & Growth for a Rolodex-built website",
+  "website-management": "Hosting & Website Support for a Rolodex-built website",
   "not-sure-yet": "Not sure yet",
 };

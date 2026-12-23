@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "../../seo";
 import {
   WebDevFaqSection,
@@ -161,9 +162,18 @@ export default function BusinessWebsitesPage() {
             <h2 id="rwd02-approach">{rwd02.approach.heading}</h2>
           </div>
           <div className="webdev-prose">
-            {rwd02.approach.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
+            <p>{rwd02.approach.firstParagraph}</p>
+            <p>
+              Once we&apos;ve built your website, you can choose optional{" "}
+              <Link href="/web-development/website-management" style={{ color: "var(--pink-text)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 700 }}>
+                Website Management &amp; Support
+              </Link>{" "}
+              and{" "}
+              <Link href="/web-development/digital-growth" style={{ color: "var(--pink-text)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 700 }}>
+                Digital Marketing &amp; Growth
+              </Link>
+              . We offer these website services to clients whose websites we build.
+            </p>
           </div>
         </div>
       </section>

@@ -78,12 +78,9 @@ export default function CustomerPortalsPage() {
         className="webdev-full-bleed webdev-dark"
         aria-labelledby="rwd05-journey"
       >
-        <div className="webdev-section-head">
-          <div>
-            <p className="eyebrow light">Signed-in experience</p>
-            <h2 id="rwd05-journey">{rwd05.portalJourney.heading}</h2>
-          </div>
-          <p className="webdev-lead-copy">{rwd05.portalJourney.intro}</p>
+        <div className="webdev-section-head single">
+          <p className="eyebrow light">Signed-in experience</p>
+          <h2 id="rwd05-journey">{rwd05.portalJourney.heading}</h2>
         </div>
 
         <div className="webdev-illustrative-box" style={{ color: "var(--ink)" }}>

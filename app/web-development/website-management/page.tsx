@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "../../seo";
 import {
   WebDevFaqSection,
@@ -67,12 +68,24 @@ export default function WebsiteManagementPage() {
         </div>
 
         <div className="webdev-split-cards three-col">
-          {rwd08.supportLevels.tiers.map((tier) => (
-            <article className="webdev-split-card" key={tier.title}>
-              <h3>{tier.title}</h3>
-              <p>{tier.copy}</p>
-            </article>
-          ))}
+          <article className="webdev-split-card">
+            <h3>Managed website</h3>
+            <p>An optional arrangement for ongoing hosting, agreed maintenance and website support.</p>
+          </article>
+          <article className="webdev-split-card">
+            <h3>Make your own content updates</h3>
+            <p>Update the agreed parts of the website yourself, with help using your editing tools when needed.</p>
+          </article>
+          <article className="webdev-split-card">
+            <h3>Website management and growth</h3>
+            <p>
+              Combine care for the website we&apos;ve built with optional{" "}
+              <Link href="/web-development/digital-growth" style={{ color: "var(--pink-text)", textDecoration: "underline", textUnderlineOffset: "3px", fontWeight: 700 }}>
+                Digital Marketing &amp; Growth
+              </Link>{" "}
+              support, so you can understand performance and work on improvements.
+            </p>
+          </article>
         </div>
 
         <p

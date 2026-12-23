@@ -126,10 +126,11 @@ export function ProjectBriefForm() {
             <p className="eyebrow">Web &amp; Digital Solutions</p>
             <h2 id="web-enquiry-title">Tell us about your project.</h2>
             <p>
-              Looking for a new website, an online store, a booking experience or
-              a more connected business solution? Tell us what you are trying to
-              achieve and what you need help with. You do not need a complete
-              technical brief to start a conversation.
+              Looking for a new website, an online shop, online bookings or
+              features that make running your business easier? Tell us what you
+              want to achieve. You do not need a technical brief. Hosting,
+              marketing and ongoing website care are optional services for
+              websites built by Rolodex.
             </p>
             <ol>
               <li>
@@ -229,7 +230,7 @@ export function ProjectBriefForm() {
                     rows={5}
                     maxLength={5000}
                     required
-                    placeholder="What does your business do, what do you have today, and what would you like your website or digital solution to do? Please don't include passwords, payment card information or other sensitive details."
+                    placeholder="What does your business do, what website do you need and what would you like it to do? If you are asking about care for a website we built, tell us which site. Please don't include passwords, payment card information or other sensitive details."
                   />
                 </label>
               </div>

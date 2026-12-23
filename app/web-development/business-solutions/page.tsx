@@ -127,8 +127,8 @@ export default function BusinessSolutionsPage() {
           <table className="webdev-table">
             <thead>
               <tr>
-                <th scope="col">Customer experience</th>
-                <th scope="col">Business workflow</th>
+                <th scope="col">What the customer does</th>
+                <th scope="col">What the business does</th>
               </tr>
             </thead>
             <tbody>
