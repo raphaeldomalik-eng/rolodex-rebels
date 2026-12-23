@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 import {
   initialiseMarketingAttribution,
   recordEnquiryOrigin,
@@ -31,6 +32,12 @@ function detectAiSource() {
 }
 
 export function AnalyticsTracker() {
+  const pathname = usePathname();
+
+  useEffect(() => {
+    recordMarketingPageContext(pathname);
+  }, [pathname]);
+
   useEffect(() => {
     function recordAiReferral() {
       const source = detectAiSource();

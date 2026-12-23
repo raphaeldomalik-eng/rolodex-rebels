@@ -92,7 +92,7 @@ export const organizationJsonLd = {
     width: 1254,
     height: 1254,
   },
-  description: "A UK music marketing agency helping artists, labels, managers, promoters, venues and festivals grow audiences, launch music, increase visibility and sell tickets.",
+  description: "A UK music marketing agency and bespoke web development studio helping artists, labels, promoters, venues, festivals and growing businesses attract customers, sell online and grow.",
   email: "joanne@rolodexrebels.co.uk",
   telephone: "+44 7934 419997",
   contactPoint: {

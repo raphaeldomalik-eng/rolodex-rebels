@@ -7,7 +7,7 @@ import { guidePages } from "./guides";
 
 export const metadata: Metadata = pageMetadata({
   title: "Music PR Guides | Rolodex Rebels",
-  description: "Practical Music PR guidance from Rolodex Rebels: independent artists, UK campaign cost, and the difference between PR and promotion — plus flyer and poster distribution.",
+  description: "Practical Music PR and distribution guides from Rolodex Rebels: UK campaign costs, independent artists, PR vs promotion, flyers and posters.",
   path: "/guides",
 });
 
