@@ -542,6 +542,7 @@ p { text-wrap: pretty; }
   .hero { grid-template-columns: 1fr; padding-top: 150px; }
   .hero-copy { max-width: 790px; }
   .hero-art { position: absolute; width: 42%; right: -5%; top: 20%; opacity: .38; }
+  .stamp { display: none; }
   .section-lead, .services-heading, .smart-head { grid-template-columns: 1fr; }
   .section-lead .eyebrow, .smart-head .eyebrow { margin-bottom: 0; }
   .section-lead > p:last-child, .services-heading > p, .smart-head > p:last-child { max-width: 720px; }
