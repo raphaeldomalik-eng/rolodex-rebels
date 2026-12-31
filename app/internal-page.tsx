@@ -39,10 +39,12 @@ export function InternalPage({
   const editorial = variant === "editorial";
 
   return (
-    <main className={["inner-site", editorial && "inner-site-editorial", className].filter(Boolean).join(" ")}>
+    <>
       <JsonLd data={breadcrumbJsonLd(breadcrumbs)} />
+      <a className="skip-link" href="#main">Skip to content</a>
       <SiteHeader />
-      <section className={editorial ? "inner-hero editorial-hero" : "inner-hero"}>
+      <main id="main" className={["inner-site", editorial && "inner-site-editorial", className].filter(Boolean).join(" ")}>
+        <section className={editorial ? "inner-hero editorial-hero" : "inner-hero"}>
         <div className="inner-hero-copy">
           {breadcrumbs.length > 1 && (
             <nav aria-label="Breadcrumb">
@@ -86,8 +88,9 @@ export function InternalPage({
           <Link className="button button-dark" href="/start-a-project">Start a project <Arrow /></Link>
         </section>
       )}
+      </main>
       <SiteFooter />
-    </main>
+    </>
   );
 }
 

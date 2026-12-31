@@ -395,6 +395,63 @@ describe("6. Brand & Truth Guardrails (Source)", () => {
   });
 });
 
+describe("6b. Security Headers, Error Recovery, Landmarks & Input Hardening (Source)", () => {
+  test("app/error.tsx and app/global-error.tsx provide accessible branded error recovery", () => {
+    const errSrc = readText("app/error.tsx");
+    assert.match(errSrc, /"use client"/);
+    assert.match(errSrc, /<main id="main"/);
+    assert.match(errSrc, /onClick=\{reset\}/);
+
+    const globalErrSrc = readText("app/global-error.tsx");
+    assert.match(globalErrSrc, /"use client"/);
+    assert.match(globalErrSrc, /<main[\s\S]*?id="main"/);
+    assert.match(globalErrSrc, /onClick=\{reset\}/);
+  });
+
+  test("next.config.mjs disables X-Powered-By and sets baseline security headers", async () => {
+    const configUrl = pathToFileURL(path.join(ROOT, "next.config.mjs")).href;
+    const { default: nextConfig } = await import(configUrl);
+    assert.equal(nextConfig.poweredByHeader, false);
+    assert.equal(typeof nextConfig.headers, "function");
+
+    const headerRules = await nextConfig.headers();
+    const globalRule = headerRules.find((r) => r.source === "/(.*)");
+    assert.ok(globalRule, "next.config.mjs must define /(.*) security headers");
+    const map = new Map(globalRule.headers.map((h) => [h.key, h.value]));
+    assert.equal(map.get("X-Content-Type-Options"), "nosniff");
+    assert.equal(map.get("Referrer-Policy"), "strict-origin-when-cross-origin");
+    assert.equal(map.get("X-Frame-Options"), "DENY");
+    assert.equal(map.get("Permissions-Policy"), "camera=(), microphone=(), geolocation=()");
+  });
+
+  test("InternalPage and NotFound place SiteHeader/SiteFooter outside <main id=\"main\"> with skip link and keyboard focus hooks", () => {
+    const internalSrc = readText("app/internal-page.tsx");
+    assert.match(internalSrc, /<a className="skip-link" href="#main">/);
+    assert.match(internalSrc, /<SiteHeader \/>[\s\S]*?<main id="main"[\s\S]*?<\/main>[\s\S]*?<SiteFooter \/>/);
+
+    const notFoundSrc = readText("app/not-found.tsx");
+    assert.match(notFoundSrc, /<a className="skip-link" href="#main">/);
+    assert.match(notFoundSrc, /<SiteHeader \/>[\s\S]*?<main id="main"[\s\S]*?<\/main>[\s\S]*?<SiteFooter \/>/);
+
+    const mobileMenuSrc = readText("app/mobile-menu.tsx");
+    assert.match(mobileMenuSrc, /"Escape"/);
+    assert.match(mobileMenuSrc, /summaryRef\.current\?\.focus\(\)/);
+
+    const consentSrc = readText("app/cookie-consent.tsx");
+    assert.match(consentSrc, /bannerRef\.current\?\.focus\(\)/);
+    assert.match(consentSrc, /settingsBtnRef\.current\?\.focus\(\)/);
+  });
+
+  test("IndexNow auth uses timingSafeEqual and web enquiry validates existingWebsite URL scheme", () => {
+    const indexNowSrc = readText("app/api/indexnow/route.ts");
+    assert.match(indexNowSrc, /timingSafeEqual/);
+
+    const actionsSrc = readText("app/start-a-project/actions.ts");
+    assert.match(actionsSrc, /isValidExistingWebsite/);
+    assert.match(actionsSrc, /parsed\.protocol === "https:" \|\| parsed\.protocol === "http:"/);
+  });
+});
+
 const hasBuiltApp =
   fs.existsSync(ROUTES_MANIFEST_PATH) &&
   fs.existsSync(path.join(NEXT_SERVER_APP_DIR, "index.html"));

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import rebelsLogoDark from "../public/rolodex-rebels-logo-footer.png";
+import { MobileMenu } from "./mobile-menu";
 import { webDevNavItems } from "./web-development/data";
 
 export const navItems = [
@@ -34,23 +35,20 @@ export function SiteHeader() {
         </div>
       </nav>
       <Link className="header-cta" href="/start-a-project">Start a Project</Link>
-      <details className="mobile-menu">
-        <summary>Menu</summary>
-        <nav aria-label="Mobile navigation">
-          {navItems.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
-          <Link href="/guides">Guides</Link>
-          <span className="mobile-nav-group-label">Web &amp; Digital Solutions</span>
-          <Link href="/web-development">Web &amp; Digital Solutions</Link>
-          <Link href="/web-development/ecommerce">E-commerce &amp; Retail</Link>
-          <Link href="/web-development/bookings">Bookings &amp; Reservations</Link>
-          <Link href="/web-development/business-websites">Business Websites</Link>
-          <Link href="/web-development/customer-portals">Customer Portals</Link>
-          <Link href="/web-development/business-solutions">Custom Business Solutions</Link>
-          <Link href="/web-development/digital-growth">Digital Marketing &amp; Growth</Link>
-          <Link href="/web-development/website-management">Website Management &amp; Support</Link>
-          <Link href="/start-a-project">Start a Project</Link>
-        </nav>
-      </details>
+      <MobileMenu>
+        {navItems.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
+        <Link href="/guides">Guides</Link>
+        <span className="mobile-nav-group-label">Web &amp; Digital Solutions</span>
+        <Link href="/web-development">Web &amp; Digital Solutions</Link>
+        <Link href="/web-development/ecommerce">E-commerce &amp; Retail</Link>
+        <Link href="/web-development/bookings">Bookings &amp; Reservations</Link>
+        <Link href="/web-development/business-websites">Business Websites</Link>
+        <Link href="/web-development/customer-portals">Customer Portals</Link>
+        <Link href="/web-development/business-solutions">Custom Business Solutions</Link>
+        <Link href="/web-development/digital-growth">Digital Marketing &amp; Growth</Link>
+        <Link href="/web-development/website-management">Website Management &amp; Support</Link>
+        <Link href="/start-a-project">Start a Project</Link>
+      </MobileMenu>
     </header>
   );
 }

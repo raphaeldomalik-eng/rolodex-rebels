@@ -300,6 +300,22 @@ const webLimits: Record<keyof WebEnquiry, number> = {
   requirements: 5000,
 };
 
+function isValidExistingWebsite(value: string): boolean {
+  if (!value) return true;
+  if (/\s|[\x00-\x1f\x7f]/.test(value)) return false;
+  try {
+    const parsed = new URL(value);
+    return (
+      (parsed.protocol === "https:" || parsed.protocol === "http:") &&
+      parsed.hostname.length > 0 &&
+      !parsed.username &&
+      !parsed.password
+    );
+  } catch {
+    return false;
+  }
+}
+
 function validateWebEnquiry(enquiry: WebEnquiry) {
   if (!enquiry.name || !enquiry.email || !enquiry.serviceInterest || !enquiry.requirements) {
     return "Please complete every required field.";
@@ -311,6 +327,10 @@ function validateWebEnquiry(enquiry: WebEnquiry) {
 
   for (const [name, maxLength] of Object.entries(webLimits) as [keyof WebEnquiry, number][]) {
     if (enquiry[name].length > maxLength) return "One or more answers are too long.";
+  }
+
+  if (!isValidExistingWebsite(enquiry.existingWebsite)) {
+    return "Please enter a full http:// or https:// website address.";
   }
 
   if (!webServiceOptions.includes(enquiry.serviceInterest as (typeof webServiceOptions)[number])) {

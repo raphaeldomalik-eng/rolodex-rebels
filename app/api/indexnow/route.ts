@@ -1,8 +1,17 @@
+import { createHash, timingSafeEqual } from "node:crypto";
 import { SITE_URL } from "../../seo";
 import { INDEXNOW_KEY, INDEXNOW_KEY_LOCATION } from "../../indexnow";
 import { indexablePathnames } from "../../indexable-routes";
 
 const INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow";
+
+function timingSafeBearerMatch(header: string | null, secret: string): boolean {
+  if (!header) return false;
+  const expected = `Bearer ${secret}`;
+  const a = createHash("sha256").update(header).digest();
+  const b = createHash("sha256").update(expected).digest();
+  return timingSafeEqual(a, b);
+}
 
 export async function POST(request: Request) {
   const secret = process.env.INDEXNOW_SECRET;
@@ -11,7 +20,7 @@ export async function POST(request: Request) {
     return Response.json({ error: "IndexNow is not configured." }, { status: 503 });
   }
 
-  if (request.headers.get("authorization") !== `Bearer ${secret}`) {
+  if (!timingSafeBearerMatch(request.headers.get("authorization"), secret)) {
     return Response.json({ error: "Unauthorised." }, { status: 401 });
   }
 
